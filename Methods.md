@@ -36,11 +36,11 @@ The problems that indicate you understand this are numbers **43, 50, 58 & 60**.
 
 **Extension work:**
 
-038 https://replit.com/@AutoGradedCo294/038-Method-Header-Practice-3#Main.java
-041 https://replit.com/@AutoGradedCo294/041-Method-Header-Practice-6#Main.java
-044 https://replit.com/@AutoGradedCo294/044-Method-Header-Challenge-1-Optional#Main.java
-052 https://replit.com/@AutoGradedCo294/052-Accumulator-Method-Challenge-2-optional#Main.java
-057 https://replit.com/@AutoGradedCo294/057-Accumulator-Method-String-Challenge-1-optional#Main.java
+* 038 https://replit.com/@AutoGradedCo294/038-Method-Header-Practice-3#Main.java
+* 041 https://replit.com/@AutoGradedCo294/041-Method-Header-Practice-6#Main.java
+* 044 https://replit.com/@AutoGradedCo294/044-Method-Header-Challenge-1-Optional#Main.java
+* 052 https://replit.com/@AutoGradedCo294/052-Accumulator-Method-Challenge-2-optional#Main.java
+* 057 https://replit.com/@AutoGradedCo294/057-Accumulator-Method-String-Challenge-1-optional#Main.java
 
 **There are also some nice problems below:**
 
