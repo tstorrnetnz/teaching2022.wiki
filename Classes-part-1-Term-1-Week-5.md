@@ -34,6 +34,8 @@ The key problems in repl.it are **61, 62 and 67 & 68**.
 * 068 https://repl.it/@trevorstorr/2021068
 
 In my experience, this takes a while to understand - there is a lot of new ideas to take in. Tutorial tomorrow at 11 for those who need a second go!
+
 **Extension work**
+
 If you complete all the four above, including the extras that are in each problem, well done!
 
