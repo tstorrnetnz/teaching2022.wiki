@@ -29,10 +29,10 @@ At this point we have revised almost all of the level 2 programming content - we
 
 The problems that indicate you understand this are numbers **43, 50, 58 & 60**. 
 
-043 https://repl.it/@trevorstorr/20210043#Main.java
-050 https://repl.it/@trevorstorr/2021050#Main.java
-058 https://repl.it/@trevorstorr/202158#Main.java
-060 https://repl.it/@trevorstorr/2021060#Main.java
+* 043 https://repl.it/@trevorstorr/20210043#Main.java
+* 050 https://repl.it/@trevorstorr/2021050#Main.java
+* 058 https://repl.it/@trevorstorr/202158#Main.java
+* 060 https://repl.it/@trevorstorr/2021060#Main.java
 
 **Extension work:**
 
