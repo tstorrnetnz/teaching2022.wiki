@@ -1,3 +1,8 @@
+[How to think like a computer scientist (HTTLACS) ](https://drive.google.com/file/d/0BzdQz45DMVPtSzFjLWw2R012UWs/view)
+
+[Otago Workbook L3](https://drive.google.com/open?id=0BzdQz45DMVPtaUlpR29RZVpOcG8)
+
+
 I am really pleased with how you are making progress. It has been good having conversations with you and seeing what progress you are making.
 
 We have not quite finished Level 2 (we have not revised lists - but this fits well with some other L3 topics) But are now going to cover some things that are Level 3.
