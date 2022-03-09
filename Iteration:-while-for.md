@@ -19,6 +19,8 @@ A great explanation of for loops https://funnelgarden.com/java-for-loop/#For_Loo
 Problem 31 is a bit more difficult.
 
 Note that I am leaving you to explore while loops for yourself - they are quite a bit easier.
+
+![Anatomy of a while loop](https://introcs.cs.princeton.edu/java/11cheatsheet/images/while.png)
 Extension work:
 OUWB problems 9 & 10 on pg 86
 https://www.codesdope.com/practice/java-loop-loop-loop/ both the Level 1 and the Level 2 problems
