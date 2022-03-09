@@ -22,3 +22,18 @@ Some supporting videos:
 * [Global variables](https://youtu.be/_ICT1qWi2cw)
 
 These are also available [here](https://sites.google.com/netnz.school.nz/csp/l2-revision?authuser=1#h.p_8aSOGqYFMx5X)
+
+Repls referred to in the lesson:
+* Adder https://repl.it/@trevorstorr/Classes-adder Explanation at https://youtu.be/SbXYCxiZFDU (also bottom of this section).
+* Cars https://repl.it/@trevorstorr/Classes-cars-1
+
+The key problems in repl.it are **61, 62 and 67 & 68**.
+* 061 https://repl.it/@trevorstorr/2021061
+* 062 https://repl.it/@trevorstorr/2021062
+* 067 https://repl.it/@trevorstorr/2021067
+* 068 https://repl.it/@trevorstorr/2021068
+
+In my experience, this takes a while to understand - there is a lot of new ideas to take in. Tutorial tomorrow at 11 for those who need a second go!
+**Extension work**
+If you complete all the four above, including the extras that are in each problem, well done!
+
