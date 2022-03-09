@@ -1,5 +1,5 @@
 ## Learning Aims - Use loops to repeat tasks
-For you to do:
+### For you to do:
 
 This week we will look at repetition using for loops.
 ![Anatomy of a for loop](https://introcs.cs.princeton.edu/java/11cheatsheet/images/for.png)
