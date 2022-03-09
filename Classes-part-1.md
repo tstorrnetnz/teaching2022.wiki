@@ -24,6 +24,8 @@ Repls referred to in the lesson:
 * Adder https://repl.it/@trevorstorr/Classes-adder Explanation at https://youtu.be/SbXYCxiZFDU (also bottom of this section).
 * Cars https://repl.it/@trevorstorr/Classes-cars-1
 
+![Classes](https://introcs.cs.princeton.edu/java/11cheatsheet/images/class.png)
+
 ### For you to do:
 
  *  Do the program on pg12 of the L3 Otago book. The code listings are [here](https://docs.google.com/document/d/1btarkuh2-e8ncvrvU_pxO8NbJrzliAok3cKq_WrZvCw/edit?usp=sharing) and [here](https://docs.google.com/document/d/1rgpS22hJ4ZGIGHo582c282S2nnLXD-TPL29lH4ipr-k/edit?usp=sharing). Do this in a repl.
