@@ -17,8 +17,8 @@ How to think like a computer scientist - chapters 10 and 11 are also recommended
 Note - this is a fairly difficult section. You may need to return to it several times.
 
 Some supporting videos:
-[JVM & Classes](https://youtu.be/dYd8C4E4xuk)
-[Classes & scope](https://youtu.be/WaBpIt844cg)
-[Global variables](https://youtu.be/_ICT1qWi2cw)
+* [JVM & Classes](https://youtu.be/dYd8C4E4xuk)
+* [Classes & scope](https://youtu.be/WaBpIt844cg)
+* [Global variables](https://youtu.be/_ICT1qWi2cw)
 
 These are also available [here](https://sites.google.com/netnz.school.nz/csp/l2-revision?authuser=1#h.p_8aSOGqYFMx5X)
