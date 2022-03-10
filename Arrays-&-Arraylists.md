@@ -46,4 +46,4 @@ And [here is a more detailed page](https://beginnersbook.com/2013/12/hashmap-in-
 
 I have made a simple repl that demonstrates this for NSN numbers and student names. https://repl.it/@trevorstorr/Hashmap-example
 
-Task - copy my repl into one of your own. Use the iterator in the “more detailed page” example to find the value “Trevor Storr” and get the NSN number for that entry - ie find the key for a value.
+**Task** - copy my repl into one of your own. Use the iterator in the “more detailed page” example to find the value “Trevor Storr” and get the NSN number for that entry - ie find the key for a value.
