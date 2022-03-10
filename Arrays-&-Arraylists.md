@@ -19,18 +19,20 @@ Some repls that I use for teaching
 ### For you to do:
 
 Work through the above resources as you feel the need (Reading/videos/repls) and the do the following problems:
-070 https://replit.com/@trevorstorr/202170#Main.java
-074 https://replit.com/@trevorstorr/202174#Main.java
-081 https://replit.com/@trevorstorr/2021081#Main.java
-103 https://replit.com/@trevorstorr/2021103#Main.java
-104 https://replit.com/@trevorstorr/2021104#Main.java
-105 https://replit.com/@trevorstorr/2021105#Main.java
-106 https://replit.com/@trevorstorr/2021106#Main.java
-107 https://replit.com/@trevorstorr/2021107#Main.java
-110 https://replit.com/@trevorstorr/2021110#Main.java
+* 070 https://replit.com/@trevorstorr/202170#Main.java
+* 074 https://replit.com/@trevorstorr/202174#Main.java
+* 081 https://replit.com/@trevorstorr/2021081#Main.java
+* 103 https://replit.com/@trevorstorr/2021103#Main.java
+* 104 https://replit.com/@trevorstorr/2021104#Main.java
+* 105 https://replit.com/@trevorstorr/2021105#Main.java
+* 106 https://replit.com/@trevorstorr/2021106#Main.java
+* 107 https://replit.com/@trevorstorr/2021107#Main.java
+* 110 https://replit.com/@trevorstorr/2021110#Main.java
 
 **Extra work for the enthusiastic**
+
 **Hashmaps**
+
 Hashmaps are a type of data structure that allows you to store information as a pair. For example name:address or NSN number: Name
 
 It is much simpler to use hashmaps for data that naturally occurs in pairs than an array or arraylist.
