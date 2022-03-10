@@ -15,3 +15,33 @@ Videos made by me that outline these ideas include:
 Some repls that I use for teaching
 * Arrays: https://repl.it/@trevorstorr/Java-Arrays
 * Arraylists: https://repl.it/@trevorstorr/Java-ArrayLists
+
+### For you to do:
+
+Work through the above resources as you feel the need (Reading/videos/repls) and the do the following problems:
+070 https://replit.com/@trevorstorr/202170#Main.java
+074 https://replit.com/@trevorstorr/202174#Main.java
+081 https://replit.com/@trevorstorr/2021081#Main.java
+103 https://replit.com/@trevorstorr/2021103#Main.java
+104 https://replit.com/@trevorstorr/2021104#Main.java
+105 https://replit.com/@trevorstorr/2021105#Main.java
+106 https://replit.com/@trevorstorr/2021106#Main.java
+107 https://replit.com/@trevorstorr/2021107#Main.java
+110 https://replit.com/@trevorstorr/2021110#Main.java
+
+**Extra work for the enthusiastic**
+**Hashmaps**
+Hashmaps are a type of data structure that allows you to store information as a pair. For example name:address or NSN number: Name
+
+It is much simpler to use hashmaps for data that naturally occurs in pairs than an array or arraylist.
+
+There are special methods for inserting, deleting and searching hashmaps, and also specialised types of hashmaps.
+
+[This video introduces the concept of hashmaps ](https://www.youtube.com/watch?v=MfhjkfocRR0&t=17s) - sometimes called hash tables (the last part on linking is not required at this level)
+[This page has a really simple introduction](https://www.guru99.com/working-with-hashmaps.html) to hashmaps in Java. 
+
+And [here is a more detailed page](https://beginnersbook.com/2013/12/hashmap-in-java-with-example/) that has an example and documentation on how to use hashmaps.
+
+I have made a simple repl that demonstrates this for NSN numbers and student names. https://repl.it/@trevorstorr/Hashmap-example
+
+Task - copy my repl into one of your own. Use the iterator in the “more detailed page” example to find the value “Trevor Storr” and get the NSN number for that entry - ie find the key for a value.
