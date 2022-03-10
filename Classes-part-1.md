@@ -1,6 +1,6 @@
 [How to think like a computer scientist (HTTLACS) ](https://drive.google.com/file/d/0BzdQz45DMVPtSzFjLWw2R012UWs/view)
 
-[Otago Workbook L3](https://drive.google.com/open?id=0BzdQz45DMVPtaUlpR29RZVpOcG8)
+[Otago Workbook L3](https://drive.google.com/drive/folders/1MTuzzdzzJCZPdo4MEFb3MIUGsht6QMUe)
 
 
 I am really pleased with how you are making progress. It has been good having conversations with you and seeing what progress you are making.
