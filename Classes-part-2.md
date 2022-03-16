@@ -1,0 +1,1 @@
+## Learning Aim: Make your own program that uses classes and arraylists to hold and print out data about a collection of your choice.
