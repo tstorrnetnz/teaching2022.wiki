@@ -1,1 +1,15 @@
+[How to think like a computer scientist (HTTLACS) ](https://drive.google.com/file/d/0BzdQz45DMVPtSzFjLWw2R012UWs/view)
+
+[Otago Workbook L3](https://drive.google.com/file/d/0BzdQz45DMVPtaUlpR29RZVpOcG8/view?resourcekey=0-uaABOuCDLnuBy0amQ70UKQ)
+
 ## Learning Aim: Make your own program that uses classes and arraylists to hold and print out data about a collection of your choice.
+
+The repl https://repl.it/@trevorstorr/classes-pens-1 has 2 classes Main and pens. Watch the video (i’ll put a link in when I’ve made it) explaining the purpose and organization of the program. In particular, ensure you understand the concept of setter and getter methods for the pen class. The pen objects are held in an arraylist. Therefore the arraylist has elements all of type pen that each contain details of each individual pen.
+
+Task: - write a similar program for a topic of your choice that includes a collection e.g. music cars, students in a school, animals in a zoo etc. - Do this in repl. - share it with me
+
+You can use the pens example as a template but you will need to create your own class (car/student etc).
+
+At the moment, whenever we create instances of custom classes, the data for each class - e.g. pen colour etc is manually coded into the program. This is not scalable for bigger programs - we need some way to save and load our data.
+
+One way is to read and write data to a text or comma separated value (CSV) file. We will look at this a bit later - next week perhaps.
