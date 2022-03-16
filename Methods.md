@@ -13,8 +13,11 @@ We will now revise modular programming. In Python these are called functions. In
 I have a few videos that explain the key ideas.
 
 [Introduction to methods - basic concepts](https://www.youtube.com/watch?v=g3CNMxygIJg)
+
 [Methods part 1](https://youtu.be/2m1pH7buYIo)
+
 [Methods part 1](https://www.youtube.com/watch?v=AzaeJHJvLyU)
+
 [Methods part 3](https://www.youtube.com/watch?v=jrTew5GJPh4)
 
 **Useful resources to help you out include:**
