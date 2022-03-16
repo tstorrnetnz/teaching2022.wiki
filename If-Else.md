@@ -12,12 +12,17 @@ The resources to help you are below plus [video help here](https://sites.google.
 The problems below use a few lines of code so that you can enter text into your program when it runs. They use a scanner. For example:
 
 `Scanner inp = new Scanner(System.in);`
+
    `System.out.print("In:");`
+
    `int num = inp.nextInt();`
 
 Line 1 creates a scanner variable with the value inp
+
 Line 2 prints out “In:”
+
 Line 3 uses the scanner inp to capture the next integer input and assign it to the int variable num.
+
 
 
 
