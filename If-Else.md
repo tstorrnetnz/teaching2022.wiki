@@ -1,3 +1,7 @@
+[How to think like a computer scientist (HTTLACS) ](https://drive.google.com/file/d/0BzdQz45DMVPtSzFjLWw2R012UWs/view)
+
+[Otago Workbook L2](https://drive.google.com/file/d/0BzdQz45DMVPtYlZQOVlOY3Mxc0E/view?usp=sharing&resourcekey=0-gSIZKsR3X_iBe-eFkVS5fA)
+
 ## Learning Aim: Use if/else statements to perform selection
 Selection using if/else is a straight forward concept from L1 and L2.
 
