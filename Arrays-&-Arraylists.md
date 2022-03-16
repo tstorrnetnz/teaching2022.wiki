@@ -1,6 +1,6 @@
 ## Learning Aims - understand and use Arrays and Arraylists
 
-This covers what we loosely call collections. In level 2 you may have been familiar with lists, for example a list of names. Java has multiple ways of doing this that can be chosen depending upon their use.
+This covers what we loosely call collections. In Level 2 you may have been familiar with lists, for example a list of names. Java has multiple ways of doing this that can be chosen depending upon their use.
 The reading/ relevant parts in our resources are:
 * Chapter 7 of the Y12 Otago uni Level 2 book - Array
 * Chapter 3 of the Y13 Otago uni Level 3 book - Array lists
