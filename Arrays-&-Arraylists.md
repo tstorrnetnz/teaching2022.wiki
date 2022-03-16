@@ -15,6 +15,14 @@ The reading/ relevant parts in our resources are:
 * [Chapter 7](https://books.trinket.io/thinkjava2/chapter7.html) of the How to think like a computer scientist book - Arrays
 * Sections [13.9](https://books.trinket.io/thinkjava2/chapter13.html#item781), [14.1](https://books.trinket.io/thinkjava2/chapter14.html#item800) for Array lists
 
+**Key ideas:**
+
+Arrays, Arraylists and Hashmaps are ways we can organise collections of data in Java.
+* _Arrays_ are a 'list' where you have a fixed number of places in the list, determined when you create the list. For example a list of days in the week always has 7 _elements_ (spaces/places). Arrays generally are made to hold one type of data, e.g. String or int, NOT String and int.
+* _Arraylists_ are very similar to arrays except you can add or delete elements  - it can grow or reduce in size - once it has been created.  Arraylists generally are made to hold one type of data, e.g. String or int, NOT String and int.For example, an arraylist of names of students attending a school would work as the number changes over time.
+* _Hashmaps_ are lists that have a key:value structure e.g. NSN:Student Name and are optimised so that you can search them quickly by the key to find the value.
+
+
 Videos made by me that outline these ideas include:
 * [Introduction to indexed data structures](https://youtu.be/2am_YXg2j2M)
 * [Array Methods](https://youtu.be/vI9IOKB8NLs)
