@@ -9,6 +9,17 @@ Selection using if/else is a straight forward concept from L1 and L2.
 These problems look at “if” statements in Java - also called conditionals.
 
 The resources to help you are below plus [video help here](https://sites.google.com/netnz.school.nz/csp/l2-revision?authuser=0#h.p_rdM07PdvzCow) - this is a good place to start if you are stuck.
+The problems below use a few lines of code so that you can enter text into your program when it runs. They use a scanner. For example:
+
+`Scanner inp = new Scanner(System.in);`
+   `System.out.print("In:");`
+   `int num = inp.nextInt();`
+
+Line 1 creates a scanner variable with the value inp
+Line 2 prints out “In:”
+Line 3 uses the scanner inp to capture the next integer input and assign it to the int variable num.
+
+
 
 015 https://repl.it/@trevorstorr/202015#Main.java
 
