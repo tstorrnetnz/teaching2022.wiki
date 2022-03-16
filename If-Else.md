@@ -37,7 +37,7 @@ Line 3 uses the scanner inp to capture the next integer input and assign it to t
 
 
 
-**Extension work: **
+**Extension work:**
 
 OUWB chapter 5 problems 9 - 13
 
