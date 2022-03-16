@@ -4,7 +4,7 @@ This covers what we loosely call collections. In Level 2 you may have been famil
 The reading/ relevant parts in our resources are:
 * Chapter 7 of the Y12 Otago uni Level 2 book - Array
 * Chapter 3 of the Y13 Otago uni Level 3 book - Array lists
-* [Chapter 7](https://books.trinket.io/thinkjava2/chapter7.html)of the How to think like a computer scientist book - Arrays
+* [Chapter 7](https://books.trinket.io/thinkjava2/chapter7.html) of the How to think like a computer scientist book - Arrays
 * Sections [13.9](https://books.trinket.io/thinkjava2/chapter13.html#item781), [14.1](https://books.trinket.io/thinkjava2/chapter14.html#item800) for Array lists
 
 Videos made by me that outline these ideas include:
