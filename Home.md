@@ -6,6 +6,6 @@ Welcome to the NetNZ Computer Science and Programming teaching2022 wiki!
 | T1W2 | Strings |
 | T1W3 | If/Else |
 | T1W4 | For/While (Loops) |
-| T1 W5 | Methods/Modular Programming |
+| T1 W5 | [Methods/Modular Programming[ (https://github.com/tstorrnetnz/teaching2022/wiki/Methods) |
 | T1 W6 | Classes (Part 1) |
 | T1 W7 | Arrays, arraylists & hashmaps (collections) |
