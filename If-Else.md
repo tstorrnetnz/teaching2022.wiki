@@ -4,7 +4,7 @@ For you to do:
 
 These problems look at “if” statements in Java - also called conditionals.
 
-The resources to help you are below plus video help here - this is a good place to start if you are stuck.
+The resources to help you are below plus [video help here](https://sites.google.com/netnz.school.nz/csp/l2-revision?authuser=0#h.p_rdM07PdvzCow) - this is a good place to start if you are stuck.
 
 015 https://repl.it/@trevorstorr/202015#Main.java
 
