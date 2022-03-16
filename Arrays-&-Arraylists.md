@@ -1,3 +1,9 @@
+[How to think like a computer scientist (HTTLACS) ](https://drive.google.com/file/d/0BzdQz45DMVPtSzFjLWw2R012UWs/view)
+
+[Otago Workbook L3](https://drive.google.com/file/d/0BzdQz45DMVPtaUlpR29RZVpOcG8/view?resourcekey=0-uaABOuCDLnuBy0amQ70UKQ)
+
+
+
 ## Learning Aims - understand and use Arrays and Arraylists
 
 This covers what we loosely call collections. In Level 2 you may have been familiar with lists, for example a list of names. Java has multiple ways of doing this that can be chosen depending upon their use.
