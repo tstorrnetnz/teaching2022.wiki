@@ -1,5 +1,7 @@
 Selection using if/else is a straight forward concept from L1 and L2.
 
+![comparison operators](https://introcs.cs.princeton.edu/java/11cheatsheet/images/comparison-ops.png)
+
 For you to do:
 
 These problems look at “if” statements in Java - also called conditionals.
