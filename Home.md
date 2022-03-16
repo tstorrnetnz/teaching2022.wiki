@@ -2,6 +2,10 @@ Welcome to the NetNZ Computer Science and Programming teaching2022 wiki!
 
 | Week | Content |
 | ---- | ------- |
-| T1W1 |  |
-| T2W2 |  |
-| T3W3 |  |
+| T1W1 | Variables |
+| T1W2 | Strings |
+| T1W3 | If/Else |
+| T1W4 | For/While (Loops) |
+| T1 W5 | Methods/Modular Programming |
+| T1 W6 | Classes (Part 1) |
+| T1 W7 | Arrays, arraylists & hashmaps (collections) |
