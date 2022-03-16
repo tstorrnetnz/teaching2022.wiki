@@ -17,6 +17,8 @@ The problems below use a few lines of code so that you can enter text into your 
 
    `int num = inp.nextInt();`
 
+Use Chapters 4 & 5 of the Otago University Workbook (Level 2) to support you with the following problems.
+
 Line 1 creates a scanner variable with the value inp
 
 Line 2 prints out “In:”
@@ -36,6 +38,7 @@ Line 3 uses the scanner inp to capture the next integer input and assign it to t
 017 https://repl.it/@trevorstorr/202117#Main.java
 
 018 https://repl.it/@trevorstorr/202118#Main.java
+
 
 
 
