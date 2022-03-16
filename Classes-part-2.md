@@ -4,6 +4,12 @@
 
 ## Learning Aim: Make your own program that uses classes and arraylists to hold and print out data about a collection of your choice.
 
+In this lesson we create an arraylist and fill it with instances of a class. For example, we can create a class for pens, and fill an arraylist with instances of a pen.
+
+| 0 | 1 | 2 | 3 | 4 |
+| ---- | ---- | ---- | ---- | ---- |
+| Pen #1 | Pen #2 | Pen #3 | Pen #4 | Pen #5 |
+
 The repl https://repl.it/@trevorstorr/classes-pens-1 has 2 classes Main and pens. Watch the video (i’ll put a link in when I’ve made it) explaining the purpose and organization of the program. In particular, ensure you understand the concept of setter and getter methods for the pen class. The pen objects are held in an arraylist. Therefore the arraylist has elements all of type pen that each contain details of each individual pen.
 
 Task: - write a similar program for a topic of your choice that includes a collection e.g. music cars, students in a school, animals in a zoo etc. - Do this in repl. - share it with me
