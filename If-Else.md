@@ -26,6 +26,7 @@ Line 3 uses the scanner inp to capture the next integer input and assign it to t
 
 
 
+
 015 https://repl.it/@trevorstorr/202015#Main.java
 
 016 https://repl.it/@trevorstorr/2021016#Main.java
@@ -35,7 +36,10 @@ Line 3 uses the scanner inp to capture the next integer input and assign it to t
 018 https://repl.it/@trevorstorr/202118#Main.java
 
 
-Extension work: OUWB chapter 5 problems 9 - 13
+
+**Extension work: **
+
+OUWB chapter 5 problems 9 - 13
 
 https://www.codesdope.com/practice/java-decide-if-or-else/
 
