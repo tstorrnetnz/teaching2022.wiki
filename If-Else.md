@@ -1,0 +1,17 @@
+Selection using if/else is a straight forward concept from L1 and L2.
+
+For you to do:
+
+These problems look at “if” statements in Java - also called conditionals.
+
+The resources to help you are below plus video help here - this is a good place to start if you are stuck.
+
+015 https://repl.it/@trevorstorr/202015#Main.java
+016 https://repl.it/@trevorstorr/2021016#Main.java
+017 https://repl.it/@trevorstorr/202117#Main.java
+018 https://repl.it/@trevorstorr/202118#Main.java
+
+Extension work: OUWB chapter 5 problems 9 - 13
+
+https://www.codesdope.com/practice/java-decide-if-or-else/
+Do the level 1 and level 2 problems
