@@ -7,5 +7,5 @@ Welcome to the NetNZ Computer Science and Programming teaching2022 wiki!
 | T1W3 | If/Else |
 | T1W4 | [For/While (Loops)](https://github.com/tstorrnetnz/teaching2022/wiki/Iteration:-while-for) |
 | T1 W5 | [Methods/Modular Programming](https://github.com/tstorrnetnz/teaching2022/wiki/Methods) |
-| T1 W6 | Classes (Part 1) |
+| T1 W6 | [Classes (Part 1)](https://github.com/tstorrnetnz/teaching2022/wiki/Classes-part-1) |
 | T1 W7 | Arrays, arraylists & hashmaps (collections) |
