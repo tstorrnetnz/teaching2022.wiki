@@ -1,6 +1,7 @@
 Selection using if/else is a straight forward concept from L1 and L2.
 
 ![comparison operators](https://introcs.cs.princeton.edu/java/11cheatsheet/images/comparison-ops.png)
+![if/else statements](https://introcs.cs.princeton.edu/java/11cheatsheet/images/if-else.png)
 
 For you to do:
 
