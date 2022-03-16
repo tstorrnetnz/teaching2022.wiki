@@ -21,7 +21,7 @@ The problems below use a few lines of code so that you can enter text into your 
 
    `int num = inp.nextInt();`
 
-Use Chapters 4 & 5 of the Otago University Workbook (Level 2) to support you with the following problems.
+Use Chapters 4 & 5 of the Otago University Workbook (Level 2) to support you with the following problems. Chapters 3 & 5 (for problems 15 - 17) with the addition of Chapter 9 (problem 18) in HTTLACS are also useful.
 
 Line 1 creates a scanner variable with the value inp
 
