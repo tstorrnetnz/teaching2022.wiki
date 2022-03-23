@@ -48,11 +48,13 @@ This is almost exactly the same as #4 - but the data.txt file has a header line 
 6.https://repl.it/@trevorstorr/read-from-a-file-5
 This develops the previous examples by reading the data file and making an arraylist of pen objects (using the Pen class from last week)
 
-Task - work through the above examples so that you understand them.
+### For you to do:
+* Work through the above examples so that you understand them.
 
-Task - Create a fork of this pen repl - Modify it so that pens can be loaded from a txt file. You will need to modify the menu so that it can be controlled - ie add an option to load/import from the txt file. If you do this correctly, you should be able to load pens from the data.txt file and add additional pens from the text interface. - How will you create an import type functionality that does not overwrite any existing pens in the arraylist?
+* Create a fork of the pen repl - Modify it so that pens can be loaded from a txt file. You will need to modify the menu so that it can be controlled - ie add an option to load/import from the txt file. If you do this correctly, you should be able to load pens from the data.txt file and add additional pens from the text interface. - How will you create an import type functionality that does not overwrite any existing pens in the arraylist?
 
-Extension Task  - add the ability to load from a file to the program you created last week.
+**Extension work**
+* Add the ability to load from a file to the program you created last week.
 
 6. https://repl.it/@trevorstorr/create-new-file-and-write-to-it
 Create a new text file and write to it.
