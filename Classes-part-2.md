@@ -11,7 +11,7 @@ In this lesson we create an arraylist and fill it with instances of a class. For
 | Pen #1 | Pen #2 | Pen #3 | Pen #4 | Pen #5 |
 
 The repl https://repl.it/@trevorstorr/classes-pens-1 has 2 classes Main and pens. 
-Watch the video (i’ll put a link in when I’ve made it) explaining the purpose and organization of the program. In particular, ensure you understand the concept of setter and getter methods for the pen class. The pen objects are held in an arraylist. Therefore the arraylist has elements all of type pen that each contain details of each individual pen.
+Watch the video https://youtu.be/eOFhkcVgvyI explaining the purpose and organization of the program. In particular, ensure you understand the concept of setter and getter methods for the pen class. The pen objects are held in an arraylist. Therefore the arraylist has elements all of type pen that each contain details of each individual pen.
 
 ### For you to do: 
 
