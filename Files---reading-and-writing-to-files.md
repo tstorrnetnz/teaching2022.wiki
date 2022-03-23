@@ -30,23 +30,17 @@ What if you had a spreadsheet of data to load? In this case it would be better t
 
 I have broken this down in to logical steps. This is covered in detail in the Otago Uni Level 3 workbook - chapter 5 - the examples were taken from there and modified - I suggest you look at these alongside the repls below.
 
-1.https://repl.it/@trevorstorr/read-from-a-file
-This reads data from a file - data.txt
+1. https://repl.it/@trevorstorr/read-from-a-file  This reads data from a file - data.txt
 
-2.https://repl.it/@trevorstorr/read-from-a-file-1
-This reads data from a file, puts each line of data (make, model, type, colour, price) as an element in an arraylist and reads the arraylist
+1. https://repl.it/@trevorstorr/read-from-a-file-1  This reads data from a file, puts each line of data (make, model, type, colour, price) as an element in an arraylist and reads the arraylist
 
-3.https://repl.it/@trevorstorr/read-from-a-file-2
-This is the same as #2 but split into separate methods for reading the file and printing the arraylist contents - with a main method to control it all - reads the data into an arraylist
+1. https://repl.it/@trevorstorr/read-from-a-file-2  This is the same as #2 but split into separate methods for reading the file and printing the arraylist contents - with a main method to control it all - reads the data into an arraylist
 
-4.https://repl.it/@trevorstorr/read-from-a-file-3
-This build on #3 so that we can access for example the colour or price of a pen separately, rather than all at once - but still as items in an arraylist - not objects of class Pen.
+1. https://repl.it/@trevorstorr/read-from-a-file-3  This build on #3 so that we can access for example the colour or price of a pen separately, rather than all at once - but still as items in an arraylist - not objects of class Pen.
 
-5.https://repl.it/@trevorstorr/read-from-a-file-4
-This is almost exactly the same as #4 - but the data.txt file has a header line so you can be clear what each item is
+1. https://repl.it/@trevorstorr/read-from-a-file-4  This is almost exactly the same as #4 - but the data.txt file has a header line so you can be clear what each item is
 
-6.https://repl.it/@trevorstorr/read-from-a-file-5
-This develops the previous examples by reading the data file and making an arraylist of pen objects (using the Pen class from last week)
+1. https://repl.it/@trevorstorr/read-from-a-file-5  This develops the previous examples by reading the data file and making an arraylist of pen objects (using the Pen class from last week)
 
 ### For you to do:
 * Work through the above examples so that you understand them.
