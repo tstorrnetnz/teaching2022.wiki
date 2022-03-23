@@ -17,7 +17,7 @@ You’ll notice that we are touching on each technique or strategy quite lightly
 
 **Serialization**
 
-Serialization is a pretty nifty technique. In short it allows you to save the program state for use at a later point in time. For example, perhaps your program saves data in an array list. Serialization will save your program is a special file that can be loaded so that the data does not have to be re-entered. I have put together a guide on how to use serialization with an example - https://docs.google.com/document/d/1OGOTp5cEUcA1jM67HFsGlzZRGC_AcpSZWX4rCJbsp8M/edit
+Serialization is a pretty nifty technique. In short it allows you to save the program state for use at a later point in time. For example, perhaps your program saves data in an array list. Serialization will save your program is a special file that can be loaded so that the data does not have to be re-entered. I have put together a guide on how to use serialization with an example - https://github.com/tstorrnetnz/teaching2022/wiki/Saving-the-state-of-a-program-using-serialization
 
 An example of this is in a ‘pens with serialization’ repl.  https://repl.it/@trevorstorr/Pens-with-menus-and-serialization-1  There are 2 classes - Main and Pen. When you ‘save all’ you should see a file pens.ser appear. This is created in the method saveAll - about line 128.  Loading the file takes place in the loadSaved method - about line 146. There is also a text based menu for the program - this is at the end.
 
