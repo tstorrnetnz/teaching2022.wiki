@@ -19,8 +19,45 @@ http://beginnersbook.com/2013/12/how-to-serialize-arraylist-in-java/
 
 ## Overview:
 Before using serialization, any classes that are involved need import java.io.*; and implements java.io.Serializable adding to the imports and class definitions
-![import statement](https://drive.google.com/file/d/0BzdQz45DMVPtR0xIZ1V2ZW5iRW8/view?usp=sharing&resourcekey=0-My-1NF6SFQZVvl7kFLYjhA)
-![import statement](https://drive.google.com/file/d/0BzdQz45DMVPtcjRNeWVRY2pCWVU/view?usp=sharing&resourcekey=0-ysrIYPXIxEpCIWTQDCGeXA)
 
+![import statement](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202017-05-11%2011%2046%2041.png)
+![import statement](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202017-05-11%2011%2047%2053.png)
 
+Do this for both Main and Pen classes.
 
+I adapted the menu from the cars program ( https://repl.it/GLul/43 ) - right at the bottom- so that we had options for adding pens, listing pens, save all and load saved pens. The Main method was changed so that it contains just one line - menu(); so that on starting the menu is called.
+
+![menu](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202017-05-11%2011%2023%2002.png)
+
+The methods for these - you can see them in the if/ else if section are:
+
+`if (choice == 1) {addPenMenu();}`
+
+`else if (choice == 2){listAllPenDetails(pens);}`
+
+`else if (choice == 3) {saveAll();}`
+
+`else if (choice == 4) {loadSaved();}`
+
+These also need adding to the main method as well as readIntVal and readString from the repl on user inputs (https://repl.it/FlXu/12).
+
+**addPenMenu()**
+
+![addpen](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202017-05-11%2011%2030%2058.png)
+
+This simply calls readString gets the details and stores them in the variables make, model etc and passes these to the addPen method which stores them in the arraylist pens as pen objects.
+
+**listAllPenDetails()**
+This is unchanged from the original programme and simply iterates through the pens array, getting the pen objects and then getting the details from each object.
+
+![listallpendetails](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202017-05-11%2011%2034%2026.png)
+
+**saveAll()**
+ This is the interesting part where we use serialization.
+
+![saveall](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202017-05-11%2011%2036%2020.png)
+
+**loadSaved()**
+ This is the reverse process and involves opening the pens.ser file and reading the contents to the pens arraylist.
+
+![loadsaved](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202017-05-11%2011%2043%2035.png)
