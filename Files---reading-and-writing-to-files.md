@@ -21,9 +21,6 @@ Serialization is a pretty nifty technique. In short it allows you to save the pr
 
 An example of this is in a ‘pens with serialization’ repl.  https://repl.it/@trevorstorr/Pens-with-menus-and-serialization-1  There are 2 classes - Main and Pen. When you ‘save all’ you should see a file pens.ser appear. This is created in the method saveAll - about line 128.  Loading the file takes place in the loadSaved method - about line 146. There is also a text based menu for the program - this is at the end.
 
-Task - using the example above, add both serialization and a menu to the program you created last week.
-Extension Task - Create another example, this time for books in a library. Have at least 5 fields in the library classes (Title, Author etc….). Add a menu and save data using serialization.
-
 **Reading/writing to .txt files**
 
 What if you had a spreadsheet of data to load? In this case it would be better to load the spreadsheet. We can do this by reading the spreadsheet (where the values are separated by commas (‘) and saved as a csv (comma separated values) or text file. One the data is read we can create an arraylist of pen objects from the data.
@@ -46,6 +43,9 @@ I have broken this down in to logical steps. This is covered in detail in the Ot
 * Work through the above examples so that you understand them.
 
 * Create a fork of the pen repl - Modify it so that pens can be loaded from a txt file. You will need to modify the menu so that it can be controlled - ie add an option to load/import from the txt file. If you do this correctly, you should be able to load pens from the data.txt file and add additional pens from the text interface. - How will you create an import type functionality that does not overwrite any existing pens in the arraylist?
+
+Using the '**pens with serialization repl**' example, mentioned above, add both serialization and a menu to the program you created last week.
+Extension Task - Create another example, this time for books in a library. Have at least 5 fields in the library classes (Title, Author etc….). Add a menu and save data using serialization.
 
 **Extension work**
 * Add the ability to load from a file to the program you created last week.
