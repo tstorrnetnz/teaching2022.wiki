@@ -1,0 +1,6 @@
+## Learning Aim: Read and write data from and to files so that you can store data for your programs
+Any useful program will need to store data. This could be user preferences, the state of a program when closing down/restarting or larger amounts of data e.g. from a spreadsheet or database. Most modern programs, desktop or web, will use a combination of all of these.
+
+In our case we will ignore ‘proper’ databases as they add a layer of complexity that we don’t need. Also we will be making a desktop application. The reason for this is that configuring a web application so that it is secure is also potentially complex. So for our purposes we are looking at a desktop application that can save and read data from either or both of text files (e.g. csv - comma separated files) or ‘binary’ files. A binary file is a file that is not human readable and is often used to store the state of a program before closing.
+
+You’ll notice that we are touching on each technique or strategy quite lightly. That’s because your project in Term 2 can use a range of techniques. It’s important for you to know the range of strategies that can be used - and where to find help for them. It’s less important that you know each strategy in detail yet - if you use it in your project you will have plenty of time to learn it.
