@@ -46,7 +46,6 @@ I have broken this down in to logical steps. This is covered in detail in the Ot
 
 Using the '**pens with serialization repl**' example, mentioned above, add both serialization and a menu to the program you created last week.
 
-Extension Task - 
 
 **Extension work**
 * Create another example similar to the one you wrote last week, this time for books in a library. Have at least 5 fields in the library classes (Title, Author etc….). Add a menu and save data using serialization.
