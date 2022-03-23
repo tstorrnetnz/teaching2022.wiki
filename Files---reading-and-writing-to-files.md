@@ -50,9 +50,7 @@ Using the '**pens with serialization repl**' example, mentioned above, add both 
 **Extension work**
 * Create another example similar to the one you wrote last week, this time for books in a library. Have at least 5 fields in the library classes (Title, Author etc….). Add a menu and save data using serialization.
 *Add the ability to load from a file to the program you created last week.
-
 *https://repl.it/@trevorstorr/create-new-file-and-write-to-it Create a new text file and write to it.
-
 *https://repl.it/@trevorstorr/append-text-to-an-existing-text-file
 This takes an existing file “names.txt” which has two names in it and adds several more names to the file.
 There is quite an nice explanation of how this works here: https://stackoverflow.com/questions/1625234/how-to-append-text-to-an-existing-file-in-java#1625263
