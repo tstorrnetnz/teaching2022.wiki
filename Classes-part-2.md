@@ -15,7 +15,9 @@ Watch the video https://youtu.be/eOFhkcVgvyI explaining the purpose and organiza
 
 ### For you to do: 
 
-* Write a similar program for a topic of your choice that includes a collection e.g. music cars, students in a school, animals in a zoo etc. - Do this in repl. - share it with me. You can use the pens example as a template but you will need to create your own class (car/student etc). Your program should contain an arraylist of objects created from your class (e.g. animals). It should print out the details of the objects once they have been stored in the class.
+* Write a similar program for a topic of your choice that includes a collection e.g. music cars, students in a school, animals in a zoo etc. - Do this in repl. - share it with me. You can use the pens example as a template but you will need to create your own class (car/student etc). Your program should contain an arraylist of objects created from your class (e.g. animals). 
+* Make sure your class has class variable, setter and getter methods, just like in the example repl.
+* Print out the details of the objects once they have been stored in the class. Use the getter method to do this.
 * Change the data in one of you classes by using the setter method. Print out the amended (changed) instance of the class to confirm it has in fact changed.
 
 At the moment, whenever we create instances of custom classes, the data for each class - e.g. pen colour etc is manually coded into the program. This is not scalable for bigger programs - we need some way to save and load our data.
