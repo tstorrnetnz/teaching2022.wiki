@@ -33,7 +33,7 @@ I have broken this down in to logical steps. This is covered in detail in the Ot
 1.https://repl.it/@trevorstorr/read-from-a-file
 This reads data from a file - data.txt
 
-2. https://repl.it/@trevorstorr/read-from-a-file-1
+2.https://repl.it/@trevorstorr/read-from-a-file-1
 This reads data from a file, puts each line of data (make, model, type, colour, price) as an element in an arraylist and reads the arraylist
 
 3.https://repl.it/@trevorstorr/read-from-a-file-2
