@@ -45,9 +45,11 @@ I have broken this down in to logical steps. This is covered in detail in the Ot
 * Create a fork of the pen repl - Modify it so that pens can be loaded from a txt file. You will need to modify the menu so that it can be controlled - ie add an option to load/import from the txt file. If you do this correctly, you should be able to load pens from the data.txt file and add additional pens from the text interface. - How will you create an import type functionality that does not overwrite any existing pens in the arraylist?
 
 Using the '**pens with serialization repl**' example, mentioned above, add both serialization and a menu to the program you created last week.
-Extension Task - Create another example, this time for books in a library. Have at least 5 fields in the library classes (Title, Author etc….). Add a menu and save data using serialization.
+
+Extension Task - 
 
 **Extension work**
+* Create another example similar to the one you wrote last week, this time for books in a library. Have at least 5 fields in the library classes (Title, Author etc….). Add a menu and save data using serialization.
 * Add the ability to load from a file to the program you created last week.
 
 6. https://repl.it/@trevorstorr/create-new-file-and-write-to-it
