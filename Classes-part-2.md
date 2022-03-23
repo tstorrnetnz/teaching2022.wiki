@@ -15,9 +15,7 @@ Watch the video https://youtu.be/eOFhkcVgvyI explaining the purpose and organiza
 
 ### For you to do: 
 
-Write a similar program for a topic of your choice that includes a collection e.g. music cars, students in a school, animals in a zoo etc. - Do this in repl. - share it with me
-
-You can use the pens example as a template but you will need to create your own class (car/student etc).
+* Write a similar program for a topic of your choice that includes a collection e.g. music cars, students in a school, animals in a zoo etc. - Do this in repl. - share it with me. You can use the pens example as a template but you will need to create your own class (car/student etc).
 
 At the moment, whenever we create instances of custom classes, the data for each class - e.g. pen colour etc is manually coded into the program. This is not scalable for bigger programs - we need some way to save and load our data.
 
