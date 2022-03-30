@@ -1,1 +1,13 @@
-Learning Aim: Be able to make a simple GUI
+[How to think like a computer scientist (HTTLACS) ](https://drive.google.com/file/d/0BzdQz45DMVPtSzFjLWw2R012UWs/view)
+
+[Otago Workbook L2](https://drive.google.com/file/d/0BzdQz45DMVPtYlZQOVlOY3Mxc0E/view?usp=sharing&resourcekey=0-gSIZKsR3X_iBe-eFkVS5fA)
+
+[Otago Workbook L3](https://drive.google.com/file/d/0BzdQz45DMVPtaUlpR29RZVpOcG8/view?resourcekey=0-uaABOuCDLnuBy0amQ70UKQ)
+
+## Learning Aim: Be able to make a simple GUI
+
+***
+## What is a GUI?
+
+A Graphical User Interface is how most people interact with a computer program. GUI's have buttons, check boxes, windows, menus  etc. This is in contrast to terminal programs which use text in a terminal only.
+![A GUI interface in java](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-03-31%2010-27-53.resized.png)![A terminal program in Java](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-03-31%2010-30-20.png)
