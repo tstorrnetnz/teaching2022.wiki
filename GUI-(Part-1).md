@@ -18,3 +18,6 @@ A java GUI made using the Swing Toolkit
 ![A terminal program in Java](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-03-31%2010-30-20.png) 
 
 A terminal application running Speedtest.
+
+The GUI in your program takes care of the user-interaction. The hidden (back end) of your program completes the logic, data and saving/loading aspects.
+
