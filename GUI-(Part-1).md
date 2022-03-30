@@ -10,8 +10,11 @@
 ## What is a GUI?
 
 A Graphical User Interface is how most people interact with a computer program. GUI's have buttons, check boxes, windows, menus  etc. This is in contrast to terminal programs which use text in a terminal only.
+
 ![A GUI interface in java](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-03-31%2010-27-53.resized.png)
 
-A java GUI made using the Swing Toolkit![A terminal program in Java](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-03-31%2010-30-20.png) 
+A java GUI made using the Swing Toolkit
+
+![A terminal program in Java](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-03-31%2010-30-20.png) 
 
 A terminal application running Speedtest.
