@@ -56,3 +56,5 @@ Using the '**pens with serialization repl**' example, mentioned above, add both 
 
 * https://repl.it/@trevorstorr/append-text-to-an-existing-text-file This takes an existing file “names.txt” which has two names in it and adds several more names to the file. There is quite an nice explanation of how this works here: https://stackoverflow.com/questions/1625234/how-to-append-text-to-an-existing-file-in-java#1625263
 
+* One interesting question or problem is how to write back to file any changes or edits to an arraylist of objects. Think about this scenario: you load an arraylist of objects e.g. pens, cars etc from a file. You then change the variables in a couple of the objects and add an extra object. When saving, will it be more straightforward to make edits to the txt file, or will it be easier to wipe the old file and create a new version of it using the complete set of data from objects in your arraylist?
+
