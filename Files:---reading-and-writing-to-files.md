@@ -17,7 +17,7 @@ You’ll notice that we are touching on each technique or strategy quite lightly
 
 **Serialization**
 
-I have made a brief (2 minute) [overiew of what serialization is (without code)](https://youtu.be/fuH1-LVXh7w) that you may find useful. https://youtu.be/fuH1-LVXh7w
+I have made a brief (2 minute) [overview of what serialization is (without code)](https://youtu.be/fuH1-LVXh7w) that you may find useful. https://youtu.be/fuH1-LVXh7w
 
 Serialization is a pretty nifty technique. In short it allows you to save the program state for use at a later point in time. For example, perhaps your program saves data in an array list. Serialization will save your program is a special file that can be loaded so that the data does not have to be re-entered. I have put together a guide on how to use serialization with an example - https://github.com/tstorrnetnz/teaching2022/wiki/Saving-the-state-of-a-program-using-serialization
 
