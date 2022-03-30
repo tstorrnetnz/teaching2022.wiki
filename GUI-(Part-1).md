@@ -20,4 +20,7 @@ A java GUI made using the Swing Toolkit
 A terminal application running Speedtest.
 
 The GUI in your program takes care of the user-interaction. The hidden (back end) of your program completes the logic, data and saving/loading aspects.
+![Event driven programming](https://user-images.githubusercontent.com/17152303/160940182-7bcc96a6-a124-4a97-ba73-21a19af4de3d.png)
+
+
 
