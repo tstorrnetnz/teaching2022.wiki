@@ -44,15 +44,15 @@ I have broken this down in to logical steps. This is covered in detail in the Ot
 ### For you to do:
 * Work through the above examples so that you understand them.
 
-* Create a fork of the pen repl - Modify it so that pens can be loaded from a txt file. You will need to modify the menu so that it can be controlled - ie add an option to load/import from the txt file. If you do this correctly, you should be able to load pens from the data.txt file and add additional pens from the text interface. - How will you create an import type functionality that does not overwrite any existing pens in the arraylist?
+* Create a fork of the [pen repl](https://repl.it/@trevorstorr/Pens-with-menus-and-serialization-1). Modify it so that pens can be loaded from a txt file. You will need to modify the menu so that it can be controlled - i.e. add an option to load/import from the txt file. If you do this correctly, you should be able to load pens from the data.txt file and add additional pens from the text interface. Can you create an import type functionality that does not overwrite any existing pens in the arraylist?
 
-Using the '**pens with serialization repl**' example, mentioned above, add both serialization and a menu to the program you created last week.
+* Using the '**pens with serialization repl**' example, mentioned above, add both serialization and a menu to the program you created last week (e.g. cars/planes ect).
 
 
 **Extension work**
-* Create another example similar to the one you wrote last week, this time for books in a library. Have at least 5 fields in the library classes (Title, Author etc….). Add a menu and save data using serialization.
+* Create another example similar to the one you wrote last week, this time for books in a library (if you did books last week think of something else). Have at least 5 fields in the library classes (Title, Author etc….). Add a menu and save data using serialization.
 
-* Add the ability to load from a file to the program you created last week.
+* Add the ability to load from a txt file to this program you have just created.
 
 * https://repl.it/@trevorstorr/create-new-file-and-write-to-it Create a new text file and write to it.
 
