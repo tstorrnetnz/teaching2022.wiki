@@ -22,5 +22,15 @@ A terminal application running Speedtest.
 The GUI in your program takes care of the user-interaction. The hidden (back end) of your program completes the logic, data and saving/loading aspects. This is called _Event driven programming_.
 ![Event driven programming](https://user-images.githubusercontent.com/17152303/160940182-7bcc96a6-a124-4a97-ba73-21a19af4de3d.png)
 
+There are two main ways to create a GUI:
+1. Hand-code the GUI, just like we have hand-coded everything in Replit so far.
+1. Use a special program, an Integrated Development Environment (IDE), that allows you to select, drag and drop GUI components e.g. windows, panels, buttons etc.
+
+For both 1 and 2 above you need to hand-code the program logic - what happens when events are triggered, e.g. a button is pushed.
+
+### For you to do:
+
+We are going to make a simple hand-coded GUI as well as make a similar GUI using as IDE.
+
 
 
