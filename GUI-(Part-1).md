@@ -37,6 +37,10 @@ Making a hand-coded GUI, however simple, requires a reasonable amount of code. C
 ### For you to do:
 * Work through Chapter 4, completing Tasks 1-11. Create a new repl for each task - and add to your Google Document. Note that this is a lot of work!
 
+![Chapter 4, Task 2](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-04-06%2014-29-10.png)
+
+Task 2 - Flowlayout
+
 
 
 
