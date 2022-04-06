@@ -35,7 +35,7 @@ We are going to make a simple hand-coded GUIs (this week) as well as make GUIs u
 Making a hand-coded GUI, however simple, requires a reasonable amount of code. Chapter 4 of the L3 Otago workbook covers hand-coding GUI's well. Replit can be used to code GUI's. However, there is a special 'trick' to getting them to work. [This page](https://github.com/tstorrnetnz/teaching2022/wiki/Using-Replit-to-create-and-share-GUI's) describes how to create Java GUI's in Repl.
 
 ### For you to do:
-* Work through Chapter 4, completing Tasks 1-11. Create a new repl for each task - and add to your Google Document. Note that this is a lot of work!
+* **Work through Chapter 4, completing Tasks 1-11**. Create a new repl for each task - and add to your Google Document. Note that this is a lot of work!
 
 ![Chapter 4, Task 2](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-04-06%2014-29-10.png)
 
