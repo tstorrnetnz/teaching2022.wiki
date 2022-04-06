@@ -41,6 +41,9 @@ Making a hand-coded GUI, however simple, requires a reasonable amount of code. C
 
 Task 2 - FlowLayout
 
+![Task 4 extension](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-04-06%2017-09-44.png)
+
+Task 4 extension - some nice if/else || or in here!
 
 
 
