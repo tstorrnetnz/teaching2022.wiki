@@ -41,3 +41,10 @@ Main has a Main method only, which creates a new BorderPanel instance.
         window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
     }
     }
+
+This Main class/method can be customised to run other GUI classes simply by replacing _new BorderPanel_ in
+    `window.getContentPane().add(new BorderPanel());`
+
+to have the name of the GUI class (e.g. _TemperatureConverterGUI_).
+
+![GUI in Repl](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-04-06%2012-27-56.png)
