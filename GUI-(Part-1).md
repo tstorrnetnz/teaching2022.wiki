@@ -20,7 +20,10 @@ A java GUI made using the Swing Toolkit
 A terminal application running Speedtest.
 
 The GUI in your program takes care of the user-interaction. The hidden (back end) of your program completes the logic, data and saving/loading aspects. This is called _Event driven programming_.
+
 ![Event driven programming](https://user-images.githubusercontent.com/17152303/160940182-7bcc96a6-a124-4a97-ba73-21a19af4de3d.png)
+
+## Creating a GUI
 
 There are two main ways to create a GUI:
 1. Hand-code the GUI, just like we have hand-coded everything in Replit so far.
@@ -34,9 +37,11 @@ We are going to make a simple hand-coded GUIs (this week) as well as make GUIs u
 
 Making a hand-coded GUI, however simple, requires a reasonable amount of code. Chapter 4 of the L3 Otago workbook covers hand-coding GUI's well. Replit can be used to code GUI's. However, there is a special 'trick' to getting them to work. [This page](https://github.com/tstorrnetnz/teaching2022/wiki/Using-Replit-to-create-and-share-GUI's) describes how to create Java GUI's in Repl.
 
-### For you to do:
-* **Work through Chapter 4 of the [Otago Workbook L3](https://drive.google.com/file/d/0BzdQz45DMVPtaUlpR29RZVpOcG8/view?resourcekey=0-uaABOuCDLnuBy0amQ70UKQ)
+## For you to do:
+* **Work through Chapter 4 (pg 79 -114) of the [Otago Workbook L3](https://drive.google.com/file/d/0BzdQz45DMVPtaUlpR29RZVpOcG8/view?resourcekey=0-uaABOuCDLnuBy0amQ70UKQ)
 , completing Tasks 1-11**. Create a new repl for each task - and add to your Google Document. Note that this is a lot of work!
+* **Do Task 14 on page 111** (the GUI times table tester)
+* **Extension:** Task 17 (phone survey) on pg 112
 
 ![Chapter 4, Task 2](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-04-06%2014-29-10.png)
 
