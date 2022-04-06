@@ -39,7 +39,7 @@ Making a hand-coded GUI, however simple, requires a reasonable amount of code. C
 
 ![Chapter 4, Task 2](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-04-06%2014-29-10.png)
 
-Task 2 - Flowlayout
+Task 2 - FlowLayout
 
 
 
