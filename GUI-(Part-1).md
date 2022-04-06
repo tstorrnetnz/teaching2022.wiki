@@ -28,9 +28,18 @@ There are two main ways to create a GUI:
 
 For both 1 and 2 above you need to hand-code the program logic - what happens when events are triggered, e.g. a button is pushed.
 
-### For you to do:
 
-We are going to make a simple hand-coded GUI as well as make a similar GUI using as IDE.
+
+We are going to make a simple hand-coded GUIs (this week) as well as make GUIs using an IDE (next week).
+
+Making a hand-coded GUI, however simple, requires a reasonable amount of code. Chapter 4 of the L3 Otago workbook covers hand-coding GUI's well. Replit can be used to code GUI's. However, there is a special 'trick' to getting them to work. [This page](https://github.com/tstorrnetnz/teaching2022/wiki/Using-Replit-to-create-and-share-GUI's) describes how to create Java GUI's in Repl.
+
+### For you to do:
+* Work through Chapter 4, completing Tasks 1-11. Create a new repl for each task - and add to your Google Document. Note that this is a lot of work!
+
+
+
+
 
 
 
