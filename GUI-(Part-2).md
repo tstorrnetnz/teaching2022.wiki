@@ -1,0 +1,11 @@
+[How to think like a computer scientist (HTTLACS) ](https://drive.google.com/file/d/0BzdQz45DMVPtSzFjLWw2R012UWs/view)
+
+[Otago Workbook L2](https://drive.google.com/file/d/0BzdQz45DMVPtYlZQOVlOY3Mxc0E/view?usp=sharing&resourcekey=0-gSIZKsR3X_iBe-eFkVS5fA)
+
+[Otago Workbook L3](https://drive.google.com/file/d/0BzdQz45DMVPtaUlpR29RZVpOcG8/view?resourcekey=0-uaABOuCDLnuBy0amQ70UKQ)
+
+## Learning Aim: Be able to make a simple GUI using an IDE
+
+Using an Integrated Development Environment (IDE) to create a GUI is usually quick, but drastically increases the possibility of not understanding how the GUI works!
+
+We are going to use Netbeans as our Java IDE. You will need to download and install Netbeans from [here](https://netbeans.apache.org/download/index.html). Ensure you download version 13. You may need to install a Java Development Kit (JDK) as well. [This download](https://www.codelerity.com/netbeans/) has both Netbeans and the JDK bundled together in one download.
