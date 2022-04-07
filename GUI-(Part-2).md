@@ -8,4 +8,6 @@
 
 Using an Integrated Development Environment (IDE) to create a GUI is usually quick, but drastically increases the possibility of not understanding how the GUI works!
 
+![Netbeans](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-04-07%2014-15-32.png)
+
 We are going to use Netbeans as our Java IDE. You will need to download and install Netbeans from [here](https://netbeans.apache.org/download/index.html). Ensure you download version 13. You may need to install a Java Development Kit (JDK) as well. [This download](https://www.codelerity.com/netbeans/) has both Netbeans and the JDK bundled together in one download.
