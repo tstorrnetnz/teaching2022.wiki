@@ -168,4 +168,32 @@ Here is the [documentation](https://www.google.com/url?q=https://docs.oracle.com
 
 Lets think about this in terms of valid, reasonable inputs.
 
+| | Spinner 1 | Spinner 2 | Spinner 3 |
+| -------- | -------- | -------- | -------- |
+| Time | Minutes 0 - 59 inclusive Interval of 1 (minute) | Seconds 0 - 59 inclusive Interval of 1 | Milliseconds 0 - 999 inclusive Interval of 1 |
+| Distance | Metres 50 Interval of 1.This seems reasonable for a javelin throw - could set more though | Cm 99 - 100 would be a metre. Interval of 1 | Mm 9 - 10 would be a cm Interval of 1 |
+
+Therefore the maximum and minimum will depend on if time or distance is selected. One way of controlling this is to have variables for the spinner max/min/interval and change the variables value when time/distance is selected. By pointing the Jspinners max/min/interval to the relevant variables we can make this work!
+
+Add some variables to hold the min/max intervals. These go just after the variable that you can’t edit. Switch to source view. Just after the variables -the very end of your code, add a few extra lines inside the final } and add:
+
+![img32](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image32.png)
+
+Notice how the min is always 0, interval 1, value 0 and the max is not yet set.
+
+To make the spinners get the values from these values we need to add some more code. This is done back in the GUI editor/design view.
+
+![img22](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image22.png)
+
+Select the first spinner and in the properties window for that spinner, choose the code tab. Select the 3 dots … to the right of the pre-creation code field.
+
+![img40](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image40.png)
+
+In the pop up window put:
+
+`resultField1 = new SpinnerNumberModel(spinnerValue,spinnerMin,spinnerMax,spinnerInterval);`
+
+(This is one line!)
+
+
 
