@@ -142,3 +142,30 @@ Don’t forget to add the save result button
 **Save your work.**
 
 ***
+We will now set the max and minimum in the Jspinners.
+
+Here is the [documentation](https://www.google.com/url?q=https://docs.oracle.com/javase/7/docs/api/javax/swing/JSpinner.html&sa=D&source=editors&ust=1649730172180663&usg=AOvVaw1mcH9QJPpCAiv2y9J_60wB) for spinners - quite complicated.  Spinners can have several ‘models’ applied to them - dates, lists and numbers.  We need the number model. [Look at this example](https://docs.oracle.com/javase/tutorial/uiswing/components/spinner.html) - scroll down a little to see the three models.  The [numbermodel documentation](https://www.google.com/url?q=https://docs.oracle.com/javase/8/docs/api/javax/swing/SpinnerNumberModel.html&sa=D&source=editors&ust=1649730172181449&usg=AOvVaw1NdeV5VUmfvYeS4x8cBxCL) tells use that we can set min, max and intervals.
+
+> A SpinnerModel for sequences of numbers. The upper and lower bounds of the sequence are defined by properties called minimum and maximum. The size of the increase or decrease computed by the nextValue and previousValue methods is defined by a property called stepSize. The minimum and maximum properties can be null to indicate that the sequence has no lower or upper limit. All of the properties in this class are defined in terms of two generic types: Number and Comparable, so that all Java numeric types may be accommodated. Internally, there's only support for values whose type is one of the primitive Number types:Double, Float, Long, Integer, Short, or Byte.
+
+> To create a SpinnerNumberModel for the integer range zero to one hundred, with fifty as the initial value, one could write:
+
+`Integer value = new Integer(50);`
+
+`Integer min = new Integer(0);`
+
+`Integer max = new Integer(100);`
+
+`Integer step = new Integer(1);`
+
+`SpinnerNumberModel model = new SpinnerNumberModel(value, min, max, step);`
+
+`int fifty = model.getNumber().intValue();`
+
+> Spinners for integers and doubles are common, so special constructors for these cases are provided. For example to create the model in the previous example, one could also write:
+
+`SpinnerNumberModel model = new SpinnerNumberModel(50, 0, 100, 1);`
+
+Lets think about this in terms of valid, reasonable inputs.
+
+
