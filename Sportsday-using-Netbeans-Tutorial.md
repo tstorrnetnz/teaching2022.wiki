@@ -236,3 +236,172 @@ The import is easiest.
 **Save your work!**
 
 ***
+![img26](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image26.png)
+
+You can preview the GUI using the eye icon. Check the comboboxes on tab2.  Of course the GUI does not actually respond to any events yet.  That’s our next (rather large and complicated step).
+
+Firstly, let’s get the GUI working for real - not preview mode. We are going to create the GUI by creating it with a call from the SportsDay Class (the GUI should have been created in the SportsDayGUI class).
+
+![img38](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image38.png)
+
+To get to the SportsDay class, go window > projects in the top bar, and double click on the SportsDay file. This will open up the editor for that class.
+
+Copy the main method below and paste it over the main method in the SportsDay class.
+
+    // Main method to get things started
+
+        public static void main( String args[] )
+
+        {
+
+                // Create an instance of the gui application            
+
+    javax.swing.JFrame window = new javax.swing.JFrame("Sportsday");
+
+    window.getContentPane().add(new SportsDayGUI());`
+
+    window.setVisible(true);
+
+    window.pack();
+
+        window.setDefaultCloseOperation(javax.swing.JFrame.EXIT_ON_CLOSE);
+
+        }
+
+What this does: creates a new Jframe window called “Sportsday”, adds an instance of the SportsDayGUI to it ( .add(new SportsDayGUI() ), sets the visibility and sets the close operation.
+
+![img15](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image15.png)
+
+If all has gone well, clicking the green run arrow will compile the project and run it, firing up your GUI window - for real.  The spinners should not be able to go below zero.  No maximum is yet set.
+
+![img8](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image8.png)
+
+Now change the gui variable names so that they make sense - for convenience the same as the variable names used in Bluej.  Do this by selecting the button/field/box etc and using the variable name field in the code tab of the properties window to set it correctly.  It is essential that they are named precisely. Only the labels that are changed during the time/distance set up are required to be renamed.
+
+Code: tabs that the variables are on are Home, Add New Event (ANE), Add Event Results (AER)
+
+    private     JButton     saveEventButton;  ANE
+    private     JButton     saveResultButton;  AER
+    private     JButton     viewResultsButton; Home
+    private     JComboBox   ages;  ANE
+    private     JComboBox   gender;  ANE
+    private     JTextField  eventTitle; ANE
+    private     JComboBox   unit; ANE
+    private     JTextArea   textArea;  Home
+    private     SportsDay   sportsDay = new SportsDay();**//work out what this does**
+    private     JComboBox   selectEvent; AER
+    private     JComboBox   selectResultsEvent;  Home
+    private     JTextField  competitorFirstName; AER
+    private     JTextField  competitorLastName; AER
+    private     SpinnerNumberModel  resultField1; AER //These should have been set previously
+    private     SpinnerNumberModel  resultField2;  AER //These should have been set previously
+    private     SpinnerNumberModel  resultField3; AER //These should have been set previously
+    private     Integer     max;
+    private     JLabel      metresLabel;  AER
+    private     JLabel      cmLabel;  AER
+    private     JLabel      mmLabel;  AER
+    private     JLabel      minsLabel;  AER
+    private     JLabel      secsLabel;  AER
+    private     JLabel      msecsLabel;  AER
+    private     Integer     spinnerMax;
+    private     Integer     spinnerMin = 0;
+    private     Integer     spinnerInterval = 1;
+    private     Integer     spinnerValue = 0;
+
+Your variables (seen in the code view) should look something like this.
+
+    // Variables declaration - do not modify                    
+    private javax.swing.JComboBox<String> ages;
+    private javax.swing.JLabel cmLabel;
+    private javax.swing.JTextField competitorFirstName;
+    private javax.swing.JTextField competitorLastName;
+    private javax.swing.JTextField eventTitle;
+    private javax.swing.JComboBox<String> gender;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel3;
+    private javax.swing.JLabel jLabel4;
+    private javax.swing.JLabel jLabel5;
+    private javax.swing.JLabel jLabel6;
+    private javax.swing.JLabel jLabel7;
+    private javax.swing.JLabel jLabel8;
+    private javax.swing.JPanel jPanel1;
+    private javax.swing.JPanel jPanel2;
+    private javax.swing.JPanel jPanel3;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JTabbedPane jTabbedPane1;
+    private javax.swing.JLabel metresLabel;
+    private javax.swing.JLabel minsLabel;
+    private javax.swing.JLabel mmLabel;
+    private javax.swing.JLabel msecsLabel;
+    private javax.swing.JButton saveEventButton;
+    private javax.swing.JButton saveResultButton;
+    private javax.swing.JLabel secsLabel;
+    private javax.swing.JComboBox<String> selectEvent;
+    private javax.swing.JComboBox<String> selectResultsEvent;
+    private javax.swing.JSpinner spinner1;
+    private javax.swing.JSpinner spinner2;
+    private javax.swing.JSpinner spinner3;
+    private javax.swing.JTextArea textArea;
+    private javax.swing.JComboBox<String> unit;
+    private javax.swing.JButton viewResultsButton;
+
+    // End of variables declaration                  
+
+    //My variables
+
+    private     Integer     spinnerMax;
+    private     Integer     spinnerMin = 0;
+    private     Integer     spinnerInterval = 1;
+    private     Integer     spinnerValue = 0;
+    private     SpinnerNumberModel  resultField1;
+    private     SpinnerNumberModel  resultField2;
+    private     SpinnerNumberModel  resultField3;
+
+![img46](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image46.png)
+
+We will now set the visibility of the Metres/cm/sec labels to default to off on start up. Go to tab3, and Right click on the Metres label. Choose customize code and add this code:
+
+metresLabel.setVisible(false);
+
+Just pasting it in the space provided should add the post adding label.  **Repeat this for the cm and mm labels.**  Check this has worked by running the program (green arrow).
+
+![img39](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image39.png)
+
+Tab 3 should have the M/cm/mm labels missing.
+
+We will now try to get the code working for adding an event.
+
+To do this we need to create an event class, have an array of events and methods to handle them in the SportsDay class, have event handlers and listeners in the SportsDayGUI class.  Quite a lot to do!
+
+![img25](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image25.png)
+
+Create a new Event Class by R clicking on the SportsDay package > new > java Class. Name the class Event.
+
+![img31](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image31.png)
+
+[From this existing event class](https://github.com/tstorrnetnz/teaching2022/blob/main/Event.java), copy all the code, including the comment and import statements and paste it over the constructor.  The package sportsday;  line will be the only original code. **Save your work**.  The Event class contains a private inner person class and an arraylist for person objects.  Each instance of an event (eg boys 100m contains an arraylist of person results. This means results from one event cannot be mixed up with results from another event.  The methods for getting the results are also included in the event class e.g. getResults(), addCompetitor() etc.
+
+We will now get the right code in our SportsDay Class. At the moment, it has just one method, main() that calls the SportsDayGUI.  From the BlueJ version of SportsDay, copy the following methods into our netbeans version:
+
+public String getEventType(String eventName)
+
+public void addResult(String eventName, String fName, String lName, Double result)
+
+public void createNewEvent(String eventName, String eventUnit)
+
+public Event getEvent(String name)
+
+And, just beneath  public class SportsDay {  (line 12) add the arraylist variable and constructor.
+
+private ArrayList<Event> sportsDayEvents = new ArrayList<Event>();
+
+public SportsDay()
+
+    {
+
+     
+
+    }
+
+
