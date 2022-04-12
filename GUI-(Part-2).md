@@ -20,6 +20,6 @@ We are going to use Netbeans as our Java IDE. You will need to download and inst
 1. https://www.youtube.com/watch?v=GZ9MT2myBf8  This is a long tutorial but covers a lot of Swing.
 
 ### Extension
-* For those who are interested, a third alternative GUI exists called Laterna. I’ll let you explore https://github.com/mabe02/lanterna
+* For those who are interested, an alternative type of GUI exists called Laterna. I’ll let you explore https://github.com/mabe02/lanterna
 
 ![laterna](https://github.com/tstorrnetnz/teaching2022/blob/main/687474703a2f2f6d61626530322e6769746875622e696f2f6c616e7465726e612f7265736f75726365732f6c616e7465726e612e706e67.png)
