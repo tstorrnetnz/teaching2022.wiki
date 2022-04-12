@@ -225,19 +225,13 @@ If you look in the auto-generated code you will see loads of the javax.swing….
 
 The import is easiest.
 
-    `private     Integer     spinnerMax;
-
+    private     Integer     spinnerMax;
     private     Integer     spinnerMin = 0;
-
     private     Integer     spinnerInterval = 1;
-
     private     Integer     spinnerValue = 0;
-
     private     SpinnerNumberModel  resultField1;
-
     private     SpinnerNumberModel  resultField2;
-
-    private     SpinnerNumberModel  resultField3;`
+    private     SpinnerNumberModel  resultField3;
 
 **Save your work!**
 
