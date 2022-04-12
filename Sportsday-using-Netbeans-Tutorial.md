@@ -382,7 +382,7 @@ Create a new Event Class by R clicking on the SportsDay package > new > java Cla
 
 [From this existing event class](https://github.com/tstorrnetnz/teaching2022/blob/main/Event.java), copy all the code, including the comment and import statements and paste it over the constructor.  The package sportsday;  line will be the only original code. **Save your work**.  The Event class contains a private inner person class and an arraylist for person objects.  Each instance of an event (eg boys 100m contains an arraylist of person results. This means results from one event cannot be mixed up with results from another event.  The methods for getting the results are also included in the event class e.g. getResults(), addCompetitor() etc.
 
-We will now get the right code in our SportsDay Class. At the moment, it has just one method, main() that calls the SportsDayGUI.  From the BlueJ version of SportsDay, copy the following methods into our netbeans version:
+We will now get the right code in our SportsDay Class. At the moment, it has just one method, main() that calls the SportsDayGUI. [From this example of a Sportsday class](https://github.com/tstorrnetnz/teaching2022/blob/main/SportsDay.java), copy the following methods into our netbeans version:
 
 public String getEventType(String eventName)
 
@@ -394,14 +394,135 @@ public Event getEvent(String name)
 
 And, just beneath  public class SportsDay {  (line 12) add the arraylist variable and constructor.
 
-private ArrayList<Event> sportsDayEvents = new ArrayList<Event>();
+    private ArrayList<Event> sportsDayEvents = new ArrayList<Event>();
+    public SportsDay()
 
-public SportsDay()
+        {
+        }
 
-    {
+![img28](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image28.png)
 
-     
+Add the import for the arraylist by clicking on the red ! and selecting import.
+Your code should be the [same as in this listing.](https://github.com/tstorrnetnz/teaching2022/blob/main/SportsDay.java) Check it.
+
+**Save your work.**
+
+***
+We now have a gui, an Event class and a SportsDay class with an arraylist for events, with methods to handle the events.  We now need to make the gui work. We will need to add EventHandlers. Listeners and logic.  We will do this for adding an event.
+
+
+[In this version of SportsdayGUI.java](https://github.com/tstorrnetnz/teaching2022/blob/main/SportsDayGUI.java), the event handling is largely done by an inner event handling class.  This goe from about lines 383 - 584 including comments (It is essential to read these comments!).  It stops one } before the end of the code.  Copy this and paste it into the same place in your Netbeans SportsDay GUI, again 1 } before the end of the code.
+
+You may need to do some tidying up! (if these don't appear, lucky you!)
+
+![img4](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image4.png)
+
+At the first red ! add an import for the actionlistener.
+
+![img 27](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image27.png)
+
+At the second red ! and an import for action event.
+
+![img11](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image11.png)
+
+Where Jframes are used you can add an import for Jframe, similarly for Joptionpane.
+
+![img14](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image14.png)
+
+Copy the check string length method from [this version](https://github.com/tstorrnetnz/teaching2022/blob/main/SportsDayGUI.java) and paste it just above the inner event handling class (so it is just beneath your variables.) This should reduce the number of red ! a bit as this method is used in the logic a fair bit.
+
+//String length method from below:
+    /**
+     * Method to validate length of a string to see if it fits between the min and max lengths.
+     * @PARAM String inputString        The actual string that is being tested.
+     * @PARAM Integer minLength         The minimum length of the string that will pass the test.
+     * @PARAM Integer maxLength         The maximum length of the string that will pass the test.
+     * @RETURN Boolean                  True if the input string is greater than or equal to minLength and less than or equal to maxLength, otherwise, false.
+     *
+     * This method checks a strings length and returns boolean true or false if it passes the min/max length test.  It is used for validating name and event string
+     * length.
+     */
+
+    public  Boolean checkStringLength( String inputString, Integer minLength, Integer maxLength  )
+
+    {       
+        int stringLength = inputString.length();
+        if (stringLength >= minLength && stringLength <= maxLength){
+            System.out.println("pass");
+            return true;      
+
+        }       
+
+        else{
+
+            System.out.println("fail");
+            return false;
+        }
+        }
+
+At the moment, events for each button/action have their own methods associated with them. For example find these:
+private void viewResultsButtonActionPerformed(java.awt.event.ActionEvent evt) {                                                  
+
+        // TODO add your handling code here:
+    }                                                
+    private void saveEventButtonActionPerformed(java.awt.event.ActionEvent evt) {                                                
+        // TODO add your handling code here:
+    }                                              
+    private void eventTitleActionPerformed(java.awt.event.ActionEvent evt) {                                          
+        // TODO add your handling code here:
+    }                                          
+    private void competitorFirstNameActionPerformed(java.awt.event.ActionEvent evt) {                                                    
+        // TODO add your handling code here:
+    }                                                  
+    private void saveResultButtonActionPerformed(java.awt.event.ActionEvent evt) {                                                
+        // TODO add your handling code here:
+
+We will remove these and add our own event handling.
+
+![img1](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image1.png)
+Using design mode go to tab3 and click on the save result button.  It’s variable name should be saveResultButton. In the events tab of the properties window, click on the 3 …
+
+![img18](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image18.png)
+
+and do remove > OK to get rid of the handler method.  Repeat for the others (use the list above, your may be slightly different - but ensure you have no methods left.).
+
+We now need to add event listeners to each button.
+
+This is done in the constructor, which at the moment, (in Netbeans) should look like (line 23 or 24 ish)
+
+    public SportsDayGUI() {
+
+        initComponents();
 
     }
 
+We add the listeners and listener code into there.  Make you SportsDayGUI the same as below.
 
+    public SportsDayGUI() {
+
+        initComponents();
+        EventListener listener = new EventListener();
+        EventListener listenera = new EventListener();
+        EventListener listenerb = new EventListener();
+        saveEventButton.addActionListener(listener);
+        selectResultsEvent.addActionListener(listenerb);
+        viewResultsButton.addActionListener(listenerb);
+        selectEvent.addActionListener(listenera);
+        saveResultButton.addActionListener(listenera);  
+    }
+
+This creates 3 event listeners -1 for each tab - and attaches them to the buttons.
+
+As the SportsDay Class object is actually created/called from SportsDayGUI, we need to add SportsDay as  variable:
+
+    private     SportsDay   sportsDay = new SportsDay();
+
+![img37](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image37.png)
+
+Your variables should now look like above.
+
+This code should now work - try saving and running the programme - adding events and results and displaying them.
+
+Notice how the Jspinner min/max is working and how the labels change from time/distance correctly!
+
+[The complete code listing for SportsDayGUI is here.](https://github.com/tstorrnetnz/teaching2022/blob/main/SportsDayGUI.java)
