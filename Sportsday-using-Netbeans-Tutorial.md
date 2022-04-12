@@ -123,3 +123,22 @@ The GUI should now look as above.  Save your work.
 
 Let’s move on to Tab3 Add Event Results.
 
+![img13](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image13.png)
+
+The top row is made of labels, a combobox and 2 jtextfields.  Remove the text from both textfields, and Item 1, Item 2 etc from the combobox using the same techniques as for tab 2.
+
+![img30](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image30.png)
+
+Add labels as above. We add extra labels for the time & distance variables and toggle the visibility depending on the type of event chosen.  This whole way of doing things required a lot of thinking through and was probably the most difficult part of the project.
+
+![img12](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image12.png)
+
+Now add JSpinners for the 3 fields. JSpinners are useful because it is easy to set min/max numbers on them - and they only accept Numbers.  This means that input validation (preventing unacceptable data being entered is easy and lets you get a better grade.  Hint - if you need a number as input JSpinners are great!) JSpinners can be found in the Swing Controls window.
+
+![img29](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image29.png)
+
+Don’t forget to add the save result button
+
+**Save your work.**
+
+***
