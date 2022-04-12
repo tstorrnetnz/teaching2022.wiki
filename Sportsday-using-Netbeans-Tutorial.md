@@ -195,5 +195,50 @@ In the pop up window put:
 
 (This is one line!)
 
+![img19](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image19.png)
 
+Next, right click on the spinner itself and select customize code.
 
+![img34](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image34.png)
+
+ Edit the parameter of the spinner so that it holds resultsField1. You will need select custom creation from the drop down on the left.
+
+`jSpinner1 = new javax.swing.JSpinner(resultField1);`
+
+![img23](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image23.png)
+
+Finally change the spinner variable name from jSpinner1 to spinner1 in the code properties tab.  We do this so that the variable is named similarly to the BlueJ example.  **Complete all these changes for the other two spinners, spinner 2 and spinner 3.** Then add the resultsField1 2 and 3 to the variables.
+
+`private     SpinnerNumberModel  resultField1;`
+
+ `private     SpinnerNumberModel  resultField2;`
+
+`private     SpinnerNumberModel  resultField3;`
+
+![img10](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image10.png)
+
+The drop-down covers  resultField2 and 3.  The red exclamation mark shows an error. Left clicking on it gives the drop-down. The error is because we don’t have an import for javax.swing.SpinnerNumberModel. We can either add the import (click on it) or prepend (put before) the statement .ie.
+
+`private     javax.swing.SpinnerNumberModel  resultField1;`
+
+If you look in the auto-generated code you will see loads of the javax.swing….. This is another way of saying - get from  javax.swing…..
+
+The import is easiest.
+
+    `private     Integer     spinnerMax;
+
+    private     Integer     spinnerMin = 0;
+
+    private     Integer     spinnerInterval = 1;
+
+    private     Integer     spinnerValue = 0;
+
+    private     SpinnerNumberModel  resultField1;
+
+    private     SpinnerNumberModel  resultField2;
+
+    private     SpinnerNumberModel  resultField3;`
+
+**Save your work!**
+
+***
