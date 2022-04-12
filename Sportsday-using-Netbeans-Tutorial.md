@@ -60,6 +60,9 @@ Now drag a Panel (above the Tabbed Pane) into the GUI. Tab 1 should appear.
 
 Select the tabbed pane by clicking in the area to the right of tab1. The properties box should say JTabbedPane1, NOT JPanel 1. Then drag another panel ...Tab 2, should appear.  Do the same for tab 3  **Save your work.**
 
+***
+
+
 We can now build the GUI further. Tab1 can be renamed by Right clicking on it > edit text. 
 
 ![img36](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image36.png)
@@ -91,23 +94,32 @@ The age,gender and Time/Distance fields of the combobox can be set using the pro
 Change the values to:
 
 U11
-
 U12
-
 U13
-
 U14
-
 U15
-
 U16
-
 U17
-
 U18
-
 U19
 
 And click ok.
 
+![img3](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image3.png)
+
+Set the values for the gender combobox to Boys, Girls.
+
+![img45](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image45.png)
+
+...and the Time/Distance as well.
+
+The writing in the Jtextfield should be removed - Right click on it > edit and delete it.
+
+![img20](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image20.png)
+
+The GUI should now look as above.  Save your work.
+
+***
+
+Let’s move on to Tab3 Add Event Results.
 
