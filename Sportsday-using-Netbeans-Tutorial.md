@@ -80,5 +80,34 @@ Drag a JText area into the scrollpane and set the dimensions to 164, 800.  A ver
 
 ![img16](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image16.png)
 
+Now got to tab 2 - Add New Event. We need to add: labels. Comboboxes, Textfield and button (note yet to add the text field on the screenshot above).
+
+![img2](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image2.png)
+
+The age,gender and Time/Distance fields of the combobox can be set using the properties box, properties tab and clicking on the 3 dots to the right of the section called model (which should have item 1, item 2 etc in there.
+
+![img6](https://github.com/tstorrnetnz/teaching2022/blob/main/sportsday%20tutorial%20images/image6.png)
+
+Change the values to:
+
+U11
+
+U12
+
+U13
+
+U14
+
+U15
+
+U16
+
+U17
+
+U18
+
+U19
+
+And click ok.
 
 
