@@ -2,4 +2,8 @@ It is easy to create line graphs and pie charts using [JFreeChart](https://www.j
 
 ## Installation
 
-Download the [zip file ](https://github.com/jfree/jfreechart/releases/tag/v1.5.2) and expand/extract it to a safe location on your computer.
+1. Download the [zip file ](https://github.com/jfree/jfreechart/releases/tag/v1.5.2) and expand/extract it to a safe location on your computer.
+1. It now needs adding to Netbeans. In Netbeans go to Tools -> Libraries
+![dependencies](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-32-56.png)
+1. Select ![new library](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-34-10.png)'New Library'
+1. Change MyLibrary to JFreechart 1.5.3 and select
