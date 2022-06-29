@@ -9,4 +9,5 @@ It is easy to create line graphs and pie charts using [JFreeChart](https://www.j
 1. Change MyLibrary to JFreechart 1.5.3 and select OK
 1. Use Add Jar/Folder to select the extracted folder of the zip file you downloaded.
 1. **If your project is a Maven Project** - Right click on Dependencies in your project,  -> Add Dependency
-1. Complete the box as follows ![info](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-51-54.png)
+1. Complete the box as follows
+ ![info](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-51-54.png)
