@@ -5,9 +5,14 @@ It is easy to create line graphs and pie charts using [JFreeChart](https://www.j
 1. Download the [zip file ](https://github.com/jfree/jfreechart/releases/tag/v1.5.2) and expand/extract it to a safe location on your computer.
 1. It now needs adding to Netbeans. In Netbeans go to Tools -> Libraries
 ![dependencies](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-32-56.png)
+
+
 1. Select ![new library](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-34-10.png)'New Library'
 1. Change MyLibrary to JFreechart 1.5.3 and select OK
 1. Use Add Jar/Folder to select the extracted folder of the zip file you downloaded.
-1. **If your project is a Maven Project** - Right click on Dependencies in your project,  -> Add Dependency
-1. Complete the box as follows
- ![info](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-51-54.png)
+1. **If your project is a Maven Project** - Right click on Dependencies in your project,  -> Add Dependency![dependency](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-49-20.png)
+
+1. Complete the box as follows ![info](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-51-54.png)
+## Using JFreechart
+
+JFreechart is well documented with quite a few examples available for you to look at on the internet. I have made one example and produced this nice pie chart. ![pie chart](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-58-51.png)
