@@ -20,3 +20,5 @@ JFreechart is well documented with quite a few examples available for you to loo
 ## Examples
 
 There are plenty of different charts that you can make [have a look here, for example](https://www.jfree.org/jfreechart/samples.html) ![jfreechart](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2010-28-38.png)
+
+It should be straightforward to read data from a text file into an arraylist and then use the data in the arraylist for a chart.
