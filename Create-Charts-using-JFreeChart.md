@@ -16,3 +16,7 @@ It is easy to create line graphs and pie charts using [JFreeChart](https://www.j
 ## Using JFreechart
 
 JFreechart is well documented with quite a few examples available for you to look at on the internet. I have made one example and produced this nice pie chart. ![pie chart](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-06-30%2009-58-51.png) The code  for this [can be found here.](https://github.com/tstorrnetnz/teaching2022/tree/main/javafreechartexample). It uses two classes - a separate main class to run the GUI. It has a separate method to create a dataset and another method to create a chart. The constructor creates a dataset, a chart and a chartpanel. It then puts the chart in the chartpanel of a pane. The main method in the separate Main class controls/starts this process.
+
+## Examples
+
+There are plenty of different charts that you can make [have a look here, for example](https://www.jfree.org/jfreechart/samples.html) 
