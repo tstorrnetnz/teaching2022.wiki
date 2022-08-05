@@ -1,7 +1,7 @@
 Assessment dates:
 
-Mt Hutt College weds 26 Oct T4W2
+Mt Hutt College Weds 26 Oct T4W2
 
-Marian College wc 17 Oct T4 W1
+Marian College Thursday 27 Oct T4 W2
 
-Christchurch Adventist School 20 Oct T4W1
+Christchurch Adventist School Thursday 20 Oct T4W1
