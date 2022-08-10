@@ -133,3 +133,9 @@ CFG’s for example are used to see if a line of code fits the rules of a progra
 Remember we are only looking at the Formal Languages questions
 
 [2021](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2021/91908-exm-2021.pdf)
+
+and for the project external
+
+[2021](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2021/91909-exm-2021.pdf)
+[2020](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2020/91909-exm-2020.pdf)
+[2019](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2019/91909-exm-2019.pdf)
