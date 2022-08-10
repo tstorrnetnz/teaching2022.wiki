@@ -86,12 +86,12 @@ The notes below are just a quick summary of the pdf above - please work through 
 
 You will need to watch [this video](https://www.dropbox.com/s/5lxfqzxwae3at6l/CSFG%20explanation%20of%20grammar%20challenge.mp4?dl=0) that demonstrates the ‘test’ system we will use.
 
-Key term: Each rule is called a production.
+**Key term:** Each rule is called a production.
 
-Here is the [live interactive](https://csfieldguide.org.nz/en/interactives/cfg-equation-builder/?productions=S:%27a%27%20S%20%27a%27%20%7C%20%27b%27&examples=b%7Caba%7Caabaa%7Caaabaaa&hide-generator=true) that you can use to show that you understand CFG’s
-And [another slight different grammar](https://csfieldguide.org.nz/en/interactives/cfg-equation-builder/?productions=S:%27a%27%20S%20%27b%27%7C%27ab%27&examples=ab%7Caabb%7Caaaabbbb%7Caaaaaabbbbbb&hide-generator=true) for you to try out
-[Here is one](https://csfieldguide.org.nz/en/interactives/cfg-equation-builder/?productions=S:S%20S%20%7C%20%27a%27%20S%20%27b%27%7C%27ab%27&examples=ab%7Cabab%7Caabbaabb%7Cababab%7Cababaaaabbbb%7Caaaabbbbabaaabbbab&hide-generator=true) that is slightly more challenging
-Syntax errors are when you have typed something in a programming language that breaks a rule/production of the Context Free Grammar for that programming language.
+* Here is the [live interactive](https://csfieldguide.org.nz/en/interactives/cfg-equation-builder/?productions=S:%27a%27%20S%20%27a%27%20%7C%20%27b%27&examples=b%7Caba%7Caabaa%7Caaabaaa&hide-generator=true) that you can use to show that you understand CFG’s
+* And [another slight different grammar](https://csfieldguide.org.nz/en/interactives/cfg-equation-builder/?productions=S:%27a%27%20S%20%27b%27%7C%27ab%27&examples=ab%7Caabb%7Caaaabbbb%7Caaaaaabbbbbb&hide-generator=true) for you to try out
+* [Here is one](https://csfieldguide.org.nz/en/interactives/cfg-equation-builder/?productions=S:S%20S%20%7C%20%27a%27%20S%20%27b%27%7C%27ab%27&examples=ab%7Cabab%7Caabbaabb%7Cababab%7Cababaaaabbbb%7Caaaabbbbabaaabbbab&hide-generator=true) that is slightly more challenging
+* Syntax errors are when you have typed something in a programming language that breaks a rule/production of the Context Free Grammar for that programming language.
 
 CFG’s can also be used to make mathematical expressions
 [Video - explaining this is here](https://www.dropbox.com/s/j655e03z1ch5lvr/Expression%20grammar%20demonstration.mp4?dl=0) and 
