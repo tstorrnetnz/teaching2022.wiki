@@ -42,3 +42,20 @@ Accepting state
 Transitions
 Valid string
 Advantages/disadvantages of FSA’s
+
+### Regular Expressions
+
+Here is the required reading and exercises
+
+https://www.csfieldguide.org.nz/en/chapters/formal-languages/regular-expressions/
+
+Key points:
+
+* Regular expressions are used for matching Strings (text/numbers) and are very powerful.
+* Most programming languages have the ability to use regular expressions
+* Regular expressions and Finite state automata are interchangeable - every FSA can be made into a RE (and vice versa)
+* You need to be able to make and read simple regular expressions
+* The challenges at Designing Regular Expressions in the above link are good challenges to test yourself (see below)
+
+
+
