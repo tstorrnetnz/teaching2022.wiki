@@ -81,7 +81,7 @@ Here are some challenges to try to create regular expressions for:
 * a (limited) http URL, such as "http://abc.xyz", "http://abc.xyz#conclusion", "http://abc.xyz?search=fgh".
 
 ## Context Free Grammars
-
+![CFG](https://github.com/tstorrnetnz/teaching2022/blob/main/parse-tree-productions.png)
 The third and final ‘new’ thing for the external is something called Context Free Grammars. [The main resource for CFG’s is this pdf](https://drive.google.com/file/d/1Xv1O2M1P7wnsk4nAYdSCeKn3tc4pKpV0/view?usp=sharing). Feel free to download and save.
 
 The notes below are just a quick summary of the pdf above - please work through it!
