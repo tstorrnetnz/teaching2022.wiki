@@ -129,3 +129,7 @@ CFG’s are used to define programming languages.
 
 CFG’s for example are used to see if a line of code fits the rules of a programming language (think about ending a line in Java with a ;) whereas a regular expression cannot do that.
 
+## Past Papers
+Remember we are only looking at the Formal Languages questions
+
+[2021](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2021/91908-exm-2021.pdf)
