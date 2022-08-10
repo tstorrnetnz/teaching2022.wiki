@@ -46,7 +46,7 @@ Valid string
 Advantages/disadvantages of FSA’s
 
 ## Regular Expressions
-
+![RE](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-08-11%2010-03-05.png)
 Here is the required reading and exercises
 
 https://www.csfieldguide.org.nz/en/chapters/formal-languages/regular-expressions/
