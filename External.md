@@ -22,7 +22,8 @@ The 3 Areas:
 
 **Regular Expressions** Resource chapter [15.4](https://www.csfieldguide.org.nz/en/chapters/formal-languages/regular-expressions/) of the Computer Science Field Guide
 
-**Context Free Grammars** Resource chapter [15.5](https://www.csfieldguide.org.nz/en/chapters/formal-languages/grammars-and-parsing/)
+**Context Free Grammars** Resource chapter [15.5](https://www.csfieldguide.org.nz/en/chapters/formal-languages/grammars-and-parsing/)  of the Computer Science Field Guide
+
 We will work through each of the areas separately.
 
  You will need to read/do all the activities in each of the sections above, as well as the activities in class.
