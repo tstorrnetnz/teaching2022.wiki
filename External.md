@@ -94,5 +94,7 @@ You will need to watch [this video](https://www.dropbox.com/s/5lxfqzxwae3at6l/CS
 * Syntax errors are when you have typed something in a programming language that breaks a rule/production of the Context Free Grammar for that programming language.
 
 CFG’s can also be used to make mathematical expressions
-[Video - explaining this is here](https://www.dropbox.com/s/j655e03z1ch5lvr/Expression%20grammar%20demonstration.mp4?dl=0) and 
-[Some for you to try out are here](https://csfieldguide.org.nz/en/interactives/cfg-equation-builder/#)
+[Video - explaining this is here](https://www.dropbox.com/s/j655e03z1ch5lvr/Expression%20grammar%20demonstration.mp4?dl=0)
+
+### Excercises
+* [Some for you to try out are here](https://csfieldguide.org.nz/en/interactives/cfg-equation-builder/#)
