@@ -1,4 +1,7 @@
-Assessment dates:
+## Introduction
+The external (quick reminder 3 credits), is a DCAT (digital test at school and held in 2 months time.). My experience is that students can do this very successfully. The topic we are doing is **Formal Languages**. The external that you do about your project is very straightforward - I will cover this in just one lesson before the end of term.
+
+## Assessment dates
 
 Mt Hutt College Weds 26 Oct T4W2
 
@@ -8,4 +11,21 @@ Christchurch Adventist School Thursday 20 Oct T4W1
 
 Dunstan High School Monday 19 September T3W9
 
-[Computer Science Field Guide](https://www.csfieldguide.org.nz/en/chapters/formal-languages/) - where this material can be found in detail.
+
+## Formal Languages
+
+There are 3 areas to this and 2 main resources.
+
+The 3 Areas:
+
+**Finite State Automata**  Resource chapters [15.1](https://www.csfieldguide.org.nz/en/chapters/formal-languages/whats-the-big-picture/), [15.2](https://www.csfieldguide.org.nz/en/chapters/formal-languages/getting-started/) and [15.3](https://www.csfieldguide.org.nz/en/chapters/formal-languages/finite-state-automata/) of the Computer Science Field Guide.
+
+**Regular Expressions** Resource chapter [15.4](https://www.csfieldguide.org.nz/en/chapters/formal-languages/regular-expressions/) of the Computer Science Field Guide
+
+**Context Free Grammars** [this google document](https://drive.google.com/file/d/1FB8wa1XgqKcuttP406ZuMijwsMpUUIKm/view)
+
+We will work through each of the areas separately.
+
+ You will need to read/do all the activities in each of the sections above, as well as the activities in class.
+
+
