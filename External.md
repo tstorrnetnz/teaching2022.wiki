@@ -30,6 +30,8 @@ We will work through each of the areas separately.
 
 ## Finite State Automata
 
+![FSA](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-08-11%2010-00-08.png)
+
 [Short video series](https://www.youtube.com/playlist?list=PL6A42PgbxHNQA4p1SdZYv2a9ByWIBB2KJ) (watch in your own time about 15 minutes total)
 
 We will/you need to work through the exercises in chapters [15.1](https://www.csfieldguide.org.nz/en/chapters/formal-languages/whats-the-big-picture/), [15.2](https://www.csfieldguide.org.nz/en/chapters/formal-languages/getting-started/) and [15.3](https://www.csfieldguide.org.nz/en/chapters/formal-languages/finite-state-automata/) of the Computer Science Field Guide.
