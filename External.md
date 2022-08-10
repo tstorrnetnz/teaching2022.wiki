@@ -108,3 +108,24 @@ Here are a range of grammars and challenges for you to try. None of them do anyt
 * [This grammar](https://cs-field-guide-dev.csse.canterbury.ac.nz/en/interactives/cfg-equation-builder/?productions=S:%20%270%27%20S%20%7C%271%27%20A%20%7C%270%27;%20A:%20%270%27%20B%20%7C%271%27%20S%20%7C%20%271%27%20;%20B:%20%271%27%20B%20%7C%20%270%27%20A%20&examples=11%7C110%7C1001%7C1100%7C10%7C111&hide-generator=true) generates binary numbers that are multiples of three. The examples include some numbers that aren’t multiples of 3, since you can’t be sure it’s working unless it rejects incorrect strings as well as accepting correct ones. (As it happens, this language can also be generated using a regular expression.)
 * [This grammar](https://cs-field-guide-dev.csse.canterbury.ac.nz/en/interactives/cfg-equation-builder/?productions=S:%20A%20B;%20A:%20%27a%27%20A%7C%27a%27;%20B:%20%27b%27%20B%7C%27b%27%20%20&examples=ab%7Caaabbbbbb%7Caaaaab%7Caabbb&hide-generator=true) has a language that could have been implemented using a regular language - you can probably work out the FSA that would accept correct strings.
 * [This](https://cs-field-guide-dev.csse.canterbury.ac.nz/en/interactives/cfg-equation-builder/?productions=S:%20N%20V%20A%20N;%20N:%20%27Cats%27%7C%27Dogs%27;%20V:%20%27Chase%27%20%7C%20%27Like%27;%20A:%20A%20A%20%7C%20%27Green%27%20%7C%20%27Smelly%27%20%7C%20%27Fast%27;%20%20&examples=DogsLikeGreenCats%7CCatsChaseFastSmellyDogs&hide-generator=true) is a silly grammar based on the English language. English can’t usually be represented as a formal language, but this exercise gives you an idea of how the terminology in formal languages relates to ideas in English grammar.
+
+## Summary
+
+What are the similarities and differences and differences between Finite State Automata, Regular Expressions and Context Free Grammars?
+
+On a piece of paper, draw a  FSA that accepts your first name - spelled correctly with either a lower or uppercase first letter. Do the same but as a regular expression. This should be quite straightforward. Infact FSA’s and Regular expressions are just different ways of expressing the same ideas and are interchangeable (for Strings at least).
+
+Regular expressions are used in a variety (almost all) programming languages - while it would be impossible to use a FSA while programming.
+
+FSA’s are good for representing the flow of possibilities in a menu - for example on a TV remote or dishwasher, and also in designing digital circuits -  but regular expressions are not so good at this.
+
+Both FSA’s and Regular Expressions are examples of regular languages. These follow rules that allow only a fixed order of words/symbols.
+
+Some interesting uses of the ideas in FSA’s include gene sequencing - (think covid 19), automated car number plate checking,  - can you think of any others?
+
+CFG’s are much more powerful than FSA’s/Regular Expressions. CFG’s have more flexibility than FSA’s/regular expressions and can make expressions that FSA’s cannot. 
+
+CFG’s are used to define programming languages.
+
+CFG’s for example are used to see if a line of code fits the rules of a programming language (think about ending a line in Java with a ;) whereas a regular expression cannot do that.
+
