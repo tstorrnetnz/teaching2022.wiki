@@ -45,6 +45,12 @@ Transitions
 Valid string
 Advantages/disadvantages of FSA’s
 
+### Key Terms
+* **Alphabet**: The list of all possible inputs (e.g. a, b etc)
+* **Transitions**: The connections between the different states
+* **Accepting state**: The state when a FSA can stop/finish/complete. There must be at least one accepting state.
+* **Trap state**: A state that you cannot get out of!
+
 ## Regular Expressions
 ![RE](https://github.com/tstorrnetnz/teaching2022/blob/main/Screenshot%20from%202022-08-11%2010-03-05.png)
 Here is the required reading and exercises
