@@ -5,6 +5,8 @@ The external (quick reminder 3 credits), is a DCAT (digital test at school and h
 
 Mt Hutt College Weds 26 Oct T4W2
 
+Fiordland College Weds 26 Oct T4W2
+
 Marian College Thursday 27 Oct T4 W2
 
 St Bede's Thursday 27 Oct T4 W2
