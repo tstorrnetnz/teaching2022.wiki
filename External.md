@@ -95,7 +95,7 @@ Here are some challenges to try to create regular expressions for:
 ![CFG](https://github.com/tstorrnetnz/teaching2022/blob/main/parse-tree-productions.png)
 The third and final ‘new’ thing for the external is something called Context Free Grammars. [The main resource for CFG’s is this Chapter in the CS Field Guide](https://www.csfieldguide.org.nz/en/chapters/formal-languages/grammars-and-parsing/).
 
-The notes below are just a quick summary of the pdf above - please work through it!
+The notes below are just a quick summary of the web pages above - please work through it!
 
 You will need to watch [this video](https://www.dropbox.com/s/5lxfqzxwae3at6l/CSFG%20explanation%20of%20grammar%20challenge.mp4?dl=0) that demonstrates the ‘test’ system we will use.
 
@@ -104,7 +104,8 @@ You will need to watch [this video](https://www.dropbox.com/s/5lxfqzxwae3at6l/CS
 * Symbols on the left hand side of a rule (that can be replaced when the production runs) are called **non-terminals**
 * Symbols on the right hand side of a rule that do not occur on the left hand side of other rules (so cannot be replaced when the production runs) are called **terminals**
 
-** Some simple challenges**
+
+**Some simple challenges**
 * Here is the [live interactive](https://www.csfieldguide.org.nz/en/interactives/cfg-parsing-challenge/?productions=S:%27a%27%20S%20%27a%27%20%7C%20%27b%27&examples=b%7Caba%7Caabaa%7Caaabaaa&hide-generator=true) that you can use to show that you understand CFG’s
 * And [another slight different grammar](https://www.csfieldguide.org.nz/en/interactives/cfg-parsing-challenge/?productions=S:%27a%27%20S%20%27a%27%20%7C%20%27b%27&examples=a%7Cabaa%7Caabbaa%7Cbbbabbb&hide-generator=true) for you to try out
 * [Here is one](https://www.csfieldguide.org.nz/en/interactives/cfg-parsing-challenge/?productions=S:%27a%27%20S%20%27b%27%7C%27ab%27&examples=ab%7Caabb%7Caaaabbbb%7Caaaaaabbbbbb&hide-generator=true) that is slightly more challenging
