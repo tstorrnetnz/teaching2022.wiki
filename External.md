@@ -93,7 +93,7 @@ Here are some challenges to try to create regular expressions for:
 
 ## Context Free Grammars
 ![CFG](https://github.com/tstorrnetnz/teaching2022/blob/main/parse-tree-productions.png)
-The third and final ‘new’ thing for the external is something called Context Free Grammars. [The main resource for CFG’s is this pdf](https://drive.google.com/file/d/1Xv1O2M1P7wnsk4nAYdSCeKn3tc4pKpV0/view?usp=sharing). Feel free to download and save.
+The third and final ‘new’ thing for the external is something called Context Free Grammars. [The main resource for CFG’s is this Chapter in the CS Field Guide](https://www.csfieldguide.org.nz/en/chapters/formal-languages/grammars-and-parsing/).
 
 The notes below are just a quick summary of the pdf above - please work through it!
 
