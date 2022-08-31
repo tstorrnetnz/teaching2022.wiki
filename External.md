@@ -113,7 +113,7 @@ You will need to watch [this video](https://www.dropbox.com/s/5lxfqzxwae3at6l/CS
 
 CFG’s can also be used to make mathematical expressions
 [Video - explaining this is here](https://www.dropbox.com/s/j655e03z1ch5lvr/Expression%20grammar%20demonstration.mp4?dl=0)
-
+[Try this equation builder oout here.](https://www.csfieldguide.org.nz/en/interactives/cfg-parsing-challenge/?productions=E%3AN%7CE%20%27%2B%27%20E%7CE%20%27%2A%27%20E%7CE%20%27-%27%20E%7C%27(%27%20E%20%27)%27%3B%20N%3A%270%27%7C%271%27%7C%272%27%7C%273%27%7C%274%27%7C%275%27%7C%276%27%7C%277%27%7C%278%27%7C%279%27%3B&examples=2%2B3%7C3%2A(5%2B1)%7C(4%2B5)%2A(2-3)%7C1%2B2%2B3%7C((3)%2B2)&hide-generator=true)
 ### Excercises
 * [Some for you to try out are here](https://csfieldguide.org.nz/en/interactives/cfg-equation-builder/#)
 
