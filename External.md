@@ -230,12 +230,21 @@ But things can get out of hand. What if there are more letters in the alphabet? 
 
 So, instead, we just say that any unspecified transition causes the input to be rejected (that is, it behaves as though it goes into a trap state). In other words, it's fine to use the simple version above, with just two transitions.
 
+**Multiple accepting states**
 
-## Summary
+FSA's can have multiple accepting states. There is a nice problem (and solution) here:
+
+ [What is the correct FSA representation of this string?](https://cs.stackexchange.com/questions/79878/what-is-the-correct-fsa-representation-of-the-following-string-sequence/79891) 
+
+that shows this well. Read through to the end to see the working out.
+
+
+## Relative capabilities of FSA's, Regular Expressions and Context Free Grammars
 
 What are the similarities and differences and differences between Finite State Automata, Regular Expressions and Context Free Grammars?
 
-On a piece of paper, draw a  FSA that accepts your first name - spelled correctly with either a lower or uppercase first letter. Do the same but as a regular expression. This should be quite straightforward. Infact FSA’s and Regular expressions are just different ways of expressing the same ideas and are interchangeable (for Strings at least).
+**Activity one**
+On a piece of paper, draw a  FSA that accepts your first name - spelled correctly with either a lower or uppercase first letter. Do the same but as a regular expression. This should be quite straightforward. In fact FSA’s and Regular expressions are just different ways of expressing the same ideas and are interchangeable (for Strings at least).
 
 Regular expressions are used in a variety (almost all) programming languages - while it would be impossible to use a FSA while programming.
 
@@ -246,6 +255,14 @@ Both FSA’s and Regular Expressions are examples of regular languages. These fo
 Some interesting uses of the ideas in FSA’s include gene sequencing - (think covid 19), automated car number plate checking,  - can you think of any others?
 
 CFG’s are much more powerful than FSA’s/Regular Expressions. CFG’s have more flexibility than FSA’s/regular expressions and can make expressions that FSA’s cannot. 
+
+**Activity Two**
+
+Create a FSA that accepts abbb
+Create a FSA that accepts aabbbbbb
+Create a FSA that accepts aaaabbbbbbbbbbbb
+Can an FSA be created that accepts xa 3xb (ie for any number of A's accept the A's with 3 times the number of B's)?
+Can this be done with Context Free Grammars? - Try using this example.
 
 CFG’s are used to define programming languages.
 
