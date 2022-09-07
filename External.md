@@ -258,11 +258,11 @@ CFG’s are much more powerful than FSA’s/Regular Expressions. CFG’s have mo
 
 **Activity Two**
 
-Create a FSA that accepts abbb
-Create a FSA that accepts aabbbbbb
-Create a FSA that accepts aaaabbbbbbbbbbbb
-Can an FSA be created that accepts xa 3xb (ie for any number of A's accept the A's with 3 times the number of B's)?
-Can this be done with Context Free Grammars? - Try using this example.
+* Create a FSA that accepts abbb
+* Create a FSA that accepts aabbbbbb
+* Create a FSA that accepts aaaabbbbbbbbbbbb
+* Can an FSA be created that accepts xa 3xb (ie for any number of A's accept the A's with 3 times the number of B's)?
+* Can this be done with Context Free Grammars? -[Try using this example](https://bit.ly/3AUqeeJ)
 
 CFG’s are used to define programming languages.
 
