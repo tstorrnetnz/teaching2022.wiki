@@ -270,6 +270,8 @@ CFG’s for example are used to see if a line of code fits the rules of a progra
 
 # Project
 
+## Introduction
+
 For this assessment you need three images - to be provided to your school beforehand:
 * An image of your development process (Kanban board or github commits summary)
 * An image of some sample code
@@ -277,7 +279,51 @@ For this assessment you need three images - to be provided to your school before
 
 The past papers give a good guide to what is expected in the assessment. Some tips are below:
 
-## Past Papers
+
+## Making decisions and using tools and techniques
+
+You will have made decisions during your project that affect both the outcome (your final'thing'),**and** the development process itself (how you went about managing your project). You also will have made decisions about the tools and techniques used as you made your outcome.
+
+The development process includes:
+* Planning with your stakeholder to find their needs
+* Programming sprints
+* Meeting with your stakeholder to get feedback
+* Testing
+* Improvements
+
+Tools include:
+* Github
+* Netbeans any other editor
+* Any other programme
+
+Techniques include:
+* Using csv file storage or serialization or hashmaps
+* Making objects and classes
+* Error correction
+* Using the GUI editor
+## Possible questions
+The questions have previously asked:
+* For a brief description of your outcome and what it's purpose/function is
+* How decisions you have made (referring to tools and techniques) have affected/are linked/can be seen in the final outcome.
+* How decisions you have made (referring to tools and techniques) have affected/are linked/can be seen in the development process.
+* What changes you made to any of these decisions as you developed your outcome, and why
+* The contribution of stakeholder feedback to the outcome and the process.
+* What you have learned during the process.
+* What you would do differently - for both the development process and the outcome, if given the chance.
+* How your outcome addressed relevant implications/end user considerations.
+
+These questions may ask you to:
+* Describe
+* Explain (with reasons - I did this because)
+* Evaluate/Analyse (positives and negatives, include some judgements - ie better worse)
+
+### Tips
+* Refer to specific examples of your work.
+* Imagine you are explaining this to your Y7/8 homeroom teacher (i.e. smart enough to understand but knows very little about the subject)
+* Use: because, this means that, so that - this is an easy step up from A to M
+
+
+# Past Papers
 Remember we are only looking at the Formal Languages questions
 
 [2021](https://www.nzqa.govt.nz/nqfdocs/ncea-resource/exams/2021/91908-exm-2021.pdf)
