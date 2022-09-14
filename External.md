@@ -130,6 +130,8 @@ Here are a range of grammars and challenges for you to try. None of them do anyt
 * [This](https://www.csfieldguide.org.nz/en/interactives/cfg-parsing-challenge/?productions=S:%20N%20V%20A%20N;%20N:%20%27Cats%27%7C%27Dogs%27;%20V:%20%27Chase%27%20%7C%20%27Like%27;%20A:%20A%20A%20%7C%20%27Green%27%20%7C%20%27Smelly%27%20%7C%20%27Fast%27;%20%20&examples=DogsLikeGreenCats%7CCatsChaseFastSmellyDogs&hide-generator=true) is a silly grammar based on the English language. English can’t usually be represented as a formal language, but this exercise gives you an idea of how the terminology in formal languages relates to ideas in English grammar.
 ## Taking things a little further
 
+* Read through the whole paper first - the questions are not long so this will not take too much time.
+
 So far we have had a look at simple Finite State Automata (sometimes also called Finite state Machines, FSM's). Here are a few more things that would be useful for higher grades:
 
 FSA's can be divided into two categories **Deterministic** and **non-Deterministic** FSA's. The difference is quite simple. The FSA's we have looked at so far are deterministic. Each input can have **only one transition**. This means that we know (can determine) what the next state is. Non-deterministic FSA's have **more than one transition** for each input. This means you cannot know what the next state is.
@@ -318,6 +320,7 @@ These questions may ask you to:
 * Evaluate/Analyse (positives and negatives, include some judgements - ie better worse)
 
 ### Tips
+* Read through the whole paper first - the questions are not long so this will not take too much time.
 * Refer to specific examples of your work.
 * Imagine you are explaining this to your Y7/8 homeroom teacher (i.e. smart enough to understand but knows very little about the subject)
 * Use: because, this means that, so that - this is an easy step up from A to M
