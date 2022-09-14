@@ -13,7 +13,7 @@ St Bede's Thursday 27 Oct T4 W2
 
 Christchurch Adventist School Thursday 20 Oct T4W1
 
-Dunstan High School Monday 19 September T3W9
+Dunstan High School Weds 26 Oct T4W2
 
 
 # Formal Languages
