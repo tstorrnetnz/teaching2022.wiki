@@ -268,6 +268,15 @@ CFG’s are used to define programming languages.
 
 CFG’s for example are used to see if a line of code fits the rules of a programming language (think about ending a line in Java with a ;) whereas a regular expression cannot do that.
 
+# Project
+
+For this assessment you need three images - to be provided to your school beforehand:
+* An image of your development process (Kanban board or github commits summary)
+* An image of some sample code
+* An image of you programme GUI (or output if non-gui based)
+
+The past papers give a good guide to what is expected in the assessment. Some tips are below:
+
 ## Past Papers
 Remember we are only looking at the Formal Languages questions
 
